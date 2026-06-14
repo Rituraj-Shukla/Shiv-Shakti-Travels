@@ -4,7 +4,14 @@
   "use strict";
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reduce) return;
-  // plays on every home-page load / refresh (no session gate)
+
+  // Show ONLY on a genuine browser refresh (Ctrl+R / F5 / reload button) — on any page.
+  // Plain link navigation between pages must NOT trigger it.
+  var navEntry = (performance.getEntriesByType && performance.getEntriesByType("navigation")[0]) || null;
+  var isReload = navEntry
+    ? navEntry.type === "reload"
+    : (performance.navigation && performance.navigation.type === 1);
+  if (!isReload) return;
 
   // greetings — Namaste first, then a quick world tour, kept short & snappy
   var GREETS = ["नमस्ते", "Hello", "ਸਤ ਸ੍ਰੀ ਅਕਾਲ", "নমস্কার", "வணக்கம்", "નમસ્તે"];

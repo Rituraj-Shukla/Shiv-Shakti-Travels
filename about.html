@@ -121,22 +121,20 @@
     }
   </style>
 <link rel="stylesheet" href="assets/motion.css"/>
+<link rel="stylesheet" href="assets/splash.css"/>
 </head>
 <body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
 <!-- Top Navigation Shell -->
 <!-- Header / Navigation -->
-<header class="sticky top-0 z-50 bg-surface border-b border-outline-variant">
+<header class="sticky top-0 z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
 <nav class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
-<a href="index.html" class="flex items-center gap-2">
-<div class="bg-primary p-2 rounded-lg"><span class="material-symbols-outlined text-on-primary">local_taxi</span></div>
-<div class="font-display-lg text-headline-sm font-bold text-primary">Shiv Shakti <span class="text-secondary">Travels</span></div>
+<a href="index.html" class="flex items-center gap-2.5 group">
+<div class="bg-primary p-2 rounded-lg group-hover:bg-secondary transition-colors"><span class="material-symbols-outlined text-on-primary">local_taxi</span></div>
+<div class="font-display-lg text-headline-sm font-bold text-primary leading-none">Shiv Shakti <span class="text-secondary">Travels</span><span class="block font-label-sm text-[9px] tracking-[0.3em] text-on-surface-variant uppercase mt-0.5">Tours &amp; Travels</span></div>
 </a>
 <ul class="hidden md:flex items-center gap-8"><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="index.html">Home</a></li><li><a class="font-label-lg text-label-lg text-primary font-bold border-b-2 border-secondary pb-1" href="about.html">About Us</a></li><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="fleet.html">Fleet</a></li><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="destinations.html">Destinations</a></li><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="services.html">Services</a></li><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="contact.html">Contact</a></li></ul>
 <div class="flex items-center gap-3">
-<div class="hidden lg:flex flex-col items-end">
-<span class="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-widest">Talk to a Planner</span>
-<span class="font-bold text-primary">+91 90000 12345</span></div>
-<a href="contact.html" class="hidden sm:inline-block bg-secondary-container text-on-secondary-container font-label-lg text-label-lg px-6 py-3 rounded-full hover:scale-95 transition-transform duration-200 shadow-sm">Book a Cab</a>
+<a href="contact.html" class="group hidden sm:inline-flex items-center gap-2 bg-primary text-white font-label-lg text-label-lg pl-6 pr-5 py-3 rounded-full hover:bg-secondary transition-colors shadow-sm">Reserve Now <span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_outward</span></a>
 <button id="ss-menu-btn" aria-label="Open menu" class="md:hidden w-10 h-10 flex items-center justify-center rounded-lg text-primary hover:bg-surface-container"><span class="material-symbols-outlined">menu</span></button>
 </div>
 </nav>
@@ -367,76 +365,38 @@
 </section>
 </main>
 <!-- Footer Shell -->
-<footer class="bg-primary dark:bg-on-primary-container text-on-primary">
+<!-- Footer -->
+<footer class="bg-primary text-on-primary">
 <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto">
-<div class="space-y-6">
-<span class="font-display-lg text-headline-sm font-bold text-secondary-fixed block">Shiv Shakti Travels</span>
-<p class="font-body-md text-body-md opacity-70">
-          Soulful pilgrimage yatras, joyful family holidays and seamless global getaways — designed with devotion and delivered with comfort since 2008.
-        </p>
+<div>
+<a href="index.html" class="flex items-center gap-2 mb-8">
+<div class="bg-secondary-container p-1 rounded-lg"><span class="material-symbols-outlined text-on-secondary-container text-[20px]">local_taxi</span></div>
+<div class="font-display-lg text-headline-sm font-bold text-secondary-fixed">Shiv Shakti</div></a>
+<p class="text-surface-variant font-body-md text-body-md mb-8">Premium transportation crafted with devotion &mdash; serving corporates and families with absolute comfort and punctuality since 2008.</p>
 <div class="flex gap-4">
-<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
-<span class="material-symbols-outlined text-[20px]">public</span>
-</a>
-<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
-<span class="material-symbols-outlined text-[20px]">chat</span>
-</a>
-<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
-<span class="material-symbols-outlined text-[20px]">alternate_email</span>
-</a>
+<a aria-label="WhatsApp" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white/10 transition-colors" href="https://wa.me/919000012345"><span class="material-symbols-outlined text-[20px]">chat</span></a>
+<a aria-label="Instagram" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white/10 transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">photo_camera</span></a>
+<a aria-label="Community" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white/10 transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">group</span></a>
 </div>
 </div>
-<div>
-<h4 class="font-label-lg text-label-lg text-secondary-fixed mb-6 uppercase tracking-widest">Explore</h4>
-<ul class="space-y-4">
-<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="index.html">Home</a></li>
-<li><a class="font-body-md text-body-md text-secondary-fixed font-bold" href="about.html">About Us</a></li>
-<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="services.html">Tour Packages</a></li>
-<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="destinations.html">Gallery</a></li>
-<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="contact.html">Contact</a></li>
+<div><h4 class="font-bold text-lg mb-8">Explore</h4>
+<ul class="space-y-4 text-surface-variant font-label-sm text-label-sm"><li><a class="hover:text-white transition-opacity duration-200" href="index.html">Home</a></li><li><a class="hover:text-white transition-opacity duration-200" href="about.html">About Us</a></li><li><a class="hover:text-white transition-opacity duration-200" href="fleet.html">Our Fleet</a></li><li><a class="hover:text-white transition-opacity duration-200" href="destinations.html">Destinations</a></li><li><a class="hover:text-white transition-opacity duration-200" href="contact.html">Contact Us</a></li></ul></div>
+<div><h4 class="font-bold text-lg mb-8">Journeys</h4>
+<ul class="space-y-4 text-surface-variant font-label-sm text-label-sm"><li><a class="hover:text-white transition-opacity duration-200 inline-flex items-center gap-1 group" href="services.html">Corporate Employee Transport<span class="material-symbols-outlined text-[14px] opacity-0 group-hover:opacity-100 -translate-x-1 group-hover:translate-x-0 transition-all">arrow_forward</span></a></li><li><a class="hover:text-white transition-opacity duration-200 inline-flex items-center gap-1 group" href="services.html">Event Logistics<span class="material-symbols-outlined text-[14px] opacity-0 group-hover:opacity-100 -translate-x-1 group-hover:translate-x-0 transition-all">arrow_forward</span></a></li><li><a class="hover:text-white transition-opacity duration-200 inline-flex items-center gap-1 group" href="destinations.html">Outstation Roundtrips<span class="material-symbols-outlined text-[14px] opacity-0 group-hover:opacity-100 -translate-x-1 group-hover:translate-x-0 transition-all">arrow_forward</span></a></li><li><a class="hover:text-white transition-opacity duration-200 inline-flex items-center gap-1 group" href="services.html">Airport Meet &amp; Greet<span class="material-symbols-outlined text-[14px] opacity-0 group-hover:opacity-100 -translate-x-1 group-hover:translate-x-0 transition-all">arrow_forward</span></a></li><li><a class="hover:text-white transition-opacity duration-200 inline-flex items-center gap-1 group" href="fleet.html">Cab &amp; Driver Hire<span class="material-symbols-outlined text-[14px] opacity-0 group-hover:opacity-100 -translate-x-1 group-hover:translate-x-0 transition-all">arrow_forward</span></a></li></ul></div>
+<div><h4 class="font-bold text-lg mb-8">Reach us</h4>
+<ul class="space-y-6 text-surface-variant font-label-sm text-label-sm">
+<li class="flex gap-4"><span class="material-symbols-outlined text-secondary-fixed">location_on</span><span>12, Trimurti Plaza, Lake View Road,<br/>Haridwar, Uttarakhand 249401</span></li>
+<li class="flex gap-4"><span class="material-symbols-outlined text-secondary-fixed">call</span><span>+91 90000 12345</span></li>
+<li class="flex gap-4"><span class="material-symbols-outlined text-secondary-fixed">mail</span><span>yatra@shivshaktitoursandtravels.com</span></li>
 </ul>
+<div class="mt-8 flex gap-2">
+<input aria-label="Email for offers" class="bg-white/10 border-none rounded-lg px-4 py-2 w-full text-sm outline-none focus:ring-1 focus:ring-secondary" placeholder="Email for offers" type="email"/>
+<button class="bg-secondary text-white w-10 h-10 rounded-lg flex items-center justify-center shrink-0 hover:bg-secondary-fixed-dim transition-colors"><span class="material-symbols-outlined">arrow_forward</span></button>
+</div></div>
 </div>
-<div>
-<h4 class="font-label-lg text-label-lg text-secondary-fixed mb-6 uppercase tracking-widest">Journeys</h4>
-<ul class="space-y-4">
-<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="#">Pilgrimage Yatras</a></li>
-<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="#">Family Holidays</a></li>
-<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="#">Adventure Travel</a></li>
-<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="#">International Tours</a></li>
-<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="#">Cab &amp; Transport</a></li>
-</ul>
-</div>
-<div>
-<h4 class="font-label-lg text-label-lg text-secondary-fixed mb-6 uppercase tracking-widest">Reach Us</h4>
-<ul class="space-y-4">
-<li class="flex gap-3 opacity-70">
-<span class="material-symbols-outlined text-[20px]">location_on</span>
-<span class="text-body-md">12, Trimurti Plaza, Lake View Road, Haridwar, Uttarakhand 249401</span>
-</li>
-<li class="flex gap-3 opacity-70">
-<span class="material-symbols-outlined text-[20px]">call</span>
-<span class="text-body-md">+91 90000 12345</span>
-</li>
-<li class="flex gap-3 opacity-70">
-<span class="material-symbols-outlined text-[20px]">mail</span>
-<span class="text-body-md">yatra@shivshaktitoursandtravels.com</span>
-</li>
-</ul>
-<div class="mt-8">
-<div class="flex bg-white/10 rounded-full p-1 border border-white/20">
-<input class="bg-transparent border-none focus:ring-0 text-white placeholder:text-white/40 flex-1 px-4 text-sm" placeholder="Email for travel offers" type="email"/>
-<button class="bg-secondary text-on-secondary p-2 rounded-full hover:scale-105 active:scale-95 transition-all">
-<span class="material-symbols-outlined">arrow_forward</span>
-</button>
-</div>
-</div>
-</div>
-</div>
-<div class="border-t border-white/10 px-margin-desktop py-6 max-w-container-max mx-auto">
-<div class="flex flex-col md:flex-row justify-between items-center gap-4">
-<p class="font-label-sm text-label-sm opacity-50">© 2026 Shiv Shakti Tours &amp; Travels. All rights reserved.</p>
-<p class="font-label-sm text-label-sm opacity-50 italic flex items-center gap-2">Crafted with devotion in Haridwar, Bharat <span class="material-symbols-outlined text-[14px]">favorite</span></p>
-</div>
+<div class="border-t border-white/10 px-margin-desktop py-8 max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-surface-variant text-label-sm">
+<p>&copy; 2026 Shiv Shakti Tours &amp; Travels. All rights reserved.</p>
+<p class="flex items-center gap-2 italic">Crafted with devotion in Haridwar, Bharat <span class="material-symbols-outlined text-secondary-fixed text-[16px]">spa</span></p>
 </div>
 </footer>
 <script>
@@ -460,4 +420,5 @@
     });
   </script>
 <script src="assets/motion.js"></script>
+<script src="assets/splash.js"></script>
 </body></html>

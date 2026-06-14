@@ -115,6 +115,7 @@
         }
     </style>
 <link rel="stylesheet" href="assets/motion.css"/>
+<link rel="stylesheet" href="assets/splash.css"/>
 </head>
 <body class="bg-surface text-on-surface font-body-md">
 <!-- Top Bar -->
@@ -130,18 +131,15 @@
 </div>
 </div>
 <!-- Header / Navigation -->
-<header class="sticky top-0 z-50 bg-surface border-b border-outline-variant">
+<header class="sticky top-0 z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
 <nav class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
-<a href="index.html" class="flex items-center gap-2">
-<div class="bg-primary p-2 rounded-lg"><span class="material-symbols-outlined text-on-primary">local_taxi</span></div>
-<div class="font-display-lg text-headline-sm font-bold text-primary">Shiv Shakti <span class="text-secondary">Travels</span></div>
+<a href="index.html" class="flex items-center gap-2.5 group">
+<div class="bg-primary p-2 rounded-lg group-hover:bg-secondary transition-colors"><span class="material-symbols-outlined text-on-primary">local_taxi</span></div>
+<div class="font-display-lg text-headline-sm font-bold text-primary leading-none">Shiv Shakti <span class="text-secondary">Travels</span><span class="block font-label-sm text-[9px] tracking-[0.3em] text-on-surface-variant uppercase mt-0.5">Tours &amp; Travels</span></div>
 </a>
 <ul class="hidden md:flex items-center gap-8"><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="index.html">Home</a></li><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="about.html">About Us</a></li><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="fleet.html">Fleet</a></li><li><a class="font-label-lg text-label-lg text-primary font-bold border-b-2 border-secondary pb-1" href="destinations.html">Destinations</a></li><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="services.html">Services</a></li><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="contact.html">Contact</a></li></ul>
 <div class="flex items-center gap-3">
-<div class="hidden lg:flex flex-col items-end">
-<span class="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-widest">Talk to a Planner</span>
-<span class="font-bold text-primary">+91 90000 12345</span></div>
-<a href="contact.html" class="hidden sm:inline-block bg-secondary-container text-on-secondary-container font-label-lg text-label-lg px-6 py-3 rounded-full hover:scale-95 transition-transform duration-200 shadow-sm">Book a Cab</a>
+<a href="contact.html" class="group hidden sm:inline-flex items-center gap-2 bg-primary text-white font-label-lg text-label-lg pl-6 pr-5 py-3 rounded-full hover:bg-secondary transition-colors shadow-sm">Reserve Now <span class="material-symbols-outlined text-[18px] group-hover:translate-x-0.5 transition-transform">arrow_outward</span></a>
 <button id="ss-menu-btn" aria-label="Open menu" class="md:hidden w-10 h-10 flex items-center justify-center rounded-lg text-primary hover:bg-surface-container"><span class="material-symbols-outlined">menu</span></button>
 </div>
 </nav>
@@ -150,134 +148,115 @@
 </div>
 </header>
 <main>
-<section class="relative h-[60vh] min-h-[420px] overflow-hidden">
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1280px-Taj_Mahal_%28Edited%29.jpeg" alt="Agra" class="absolute inset-0 w-full h-full object-cover"/>
-<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent"></div>
+<section class="relative h-[72vh] min-h-[480px] overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1800px-Taj_Mahal_%28Edited%29.jpeg" alt="Agra" class="absolute inset-0 w-full h-full object-cover"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/45 to-primary/10"></div>
 <div class="absolute inset-0 flex items-end">
-<div class="max-w-container-max mx-auto w-full px-margin-desktop pb-12">
-<a href="destinations.html" class="inline-flex items-center gap-2 text-white/80 hover:text-white mb-5 text-label-lg"><span class="material-symbols-outlined">arrow_back</span> All Destinations</a>
-<span class="block font-label-lg text-label-lg text-secondary-fixed tracking-widest uppercase mb-3">Uttar Pradesh</span>
-<h1 class="font-display-lg text-display-lg md:text-[64px] md:leading-[70px] text-white max-w-3xl">Agra: <span class="italic font-normal">A monument to eternal love</span></h1>
+<div class="max-w-container-max mx-auto w-full px-margin-desktop pb-16">
+<a href="destinations.html" class="inline-flex items-center gap-2 text-white/80 hover:text-white mb-6 text-label-lg"><span class="material-symbols-outlined">arrow_back</span> All Destinations</a>
+<span class="flex items-center gap-3 mb-4"><span class="w-8 h-[1px] bg-secondary-fixed"></span><span class="font-label-lg text-label-lg text-secondary-fixed tracking-widest uppercase">Uttar Pradesh</span></span>
+<h1 class="font-display-lg text-display-lg md:text-[68px] md:leading-[72px] text-white max-w-3xl">Agra</h1>
+<p class="font-body-lg text-body-lg text-white/85 italic mt-4 max-w-xl">A monument to eternal love</p>
 </div></div></section>
 
-<section class="py-section-gap px-margin-desktop bg-surface">
-<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-3 gap-12">
-<div class="lg:col-span-2">
-<h2 class="font-headline-md text-headline-md text-primary mb-6">About Agra</h2>
-<p class="font-body-md text-body-md text-on-surface-variant mb-4">The Taj Mahal at sunrise is reason enough for the journey, but Agra rewards the curious with the red-sandstone Agra Fort and the ghost-city of Fatehpur Sikri.</p><p class="font-body-md text-body-md text-on-surface-variant mb-4">A popular one-day corporate day-trip — we time the drive so guests reach the East Gate before the morning crowds.</p>
-<div class="grid grid-cols-3 gap-4 mt-8"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Agra_03-2016_10_Agra_Fort.jpg/1280px-Agra_03-2016_10_Agra_Fort.jpg" alt="Agra view 1" loading="lazy" class="w-full h-40 md:h-48 object-cover rounded-2xl ss-lift"/><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg/1280px-Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg" alt="Agra view 2" loading="lazy" class="w-full h-40 md:h-48 object-cover rounded-2xl ss-lift"/><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Mehtab_Bagh_facing_Taj_Mahal.JPG/1280px-Mehtab_Bagh_facing_Taj_Mahal.JPG" alt="Agra view 3" loading="lazy" class="w-full h-40 md:h-48 object-cover rounded-2xl ss-lift"/></div>
-</div>
-<aside class="lg:col-span-1">
-<div class="bg-surface-container-low rounded-3xl border border-outline-variant p-8 sticky top-28">
-<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Journey Facts</h3>
-<div class="mb-6"><div class="flex items-center gap-4 py-4 border-b border-outline-variant last:border-0">
-<span class="material-symbols-outlined text-secondary">distance</span>
-<div><div class="text-label-sm text-on-surface-variant uppercase tracking-wide">Distance</div>
-<div class="font-bold text-primary">380 km</div></div></div><div class="flex items-center gap-4 py-4 border-b border-outline-variant last:border-0">
-<span class="material-symbols-outlined text-secondary">schedule</span>
-<div><div class="text-label-sm text-on-surface-variant uppercase tracking-wide">Drive Time</div>
-<div class="font-bold text-primary">6–7 hrs</div></div></div><div class="flex items-center gap-4 py-4 border-b border-outline-variant last:border-0">
-<span class="material-symbols-outlined text-secondary">wb_sunny</span>
-<div><div class="text-label-sm text-on-surface-variant uppercase tracking-wide">Best Season</div>
-<div class="font-bold text-primary">Oct – Mar</div></div></div><div class="flex items-center gap-4 py-4 border-b border-outline-variant last:border-0">
-<span class="material-symbols-outlined text-secondary">directions_car</span>
-<div><div class="text-label-sm text-on-surface-variant uppercase tracking-wide">Suggested Car</div>
+<!-- floating stats strip -->
+<section class="px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto -mt-12 relative z-10">
+<div class="bg-surface-container-lowest rounded-[28px] shadow-xl border border-outline-variant flex flex-wrap divide-y md:divide-y-0 md:divide-x divide-outline-variant overflow-hidden"><div class="flex-1 min-w-[150px] flex items-center gap-4 px-6 py-5">
+<span class="material-symbols-outlined text-secondary text-3xl">distance</span>
+<div><div class="text-label-sm text-on-surface-variant uppercase tracking-wide text-[11px]">Distance</div>
+<div class="font-bold text-primary">380 km</div></div></div><div class="flex-1 min-w-[150px] flex items-center gap-4 px-6 py-5">
+<span class="material-symbols-outlined text-secondary text-3xl">schedule</span>
+<div><div class="text-label-sm text-on-surface-variant uppercase tracking-wide text-[11px]">Drive Time</div>
+<div class="font-bold text-primary">6–7 hrs</div></div></div><div class="flex-1 min-w-[150px] flex items-center gap-4 px-6 py-5">
+<span class="material-symbols-outlined text-secondary text-3xl">wb_sunny</span>
+<div><div class="text-label-sm text-on-surface-variant uppercase tracking-wide text-[11px]">Best Season</div>
+<div class="font-bold text-primary">Oct – Mar</div></div></div><div class="flex-1 min-w-[150px] flex items-center gap-4 px-6 py-5">
+<span class="material-symbols-outlined text-secondary text-3xl">directions_car</span>
+<div><div class="text-label-sm text-on-surface-variant uppercase tracking-wide text-[11px]">Suggested Car</div>
 <div class="font-bold text-primary">Dzire / Innova</div></div></div></div>
-<a href="contact.html" class="w-full inline-flex justify-center items-center gap-2 bg-secondary text-white font-bold py-4 rounded-xl hover:bg-primary transition-colors mb-3">Book This Trip <span class="material-symbols-outlined">arrow_forward</span></a>
-<a href="fleet.html" class="w-full inline-flex justify-center items-center gap-2 border border-outline-variant text-primary font-bold py-4 rounded-xl hover:bg-surface-container transition-colors">Choose a Vehicle</a>
-</div></aside>
+</div></section>
+
+<section class="py-section-gap px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto">
+<div class="max-w-3xl">
+<span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">The Journey</span>
+<h2 class="font-headline-md text-headline-md text-primary mt-3 mb-6">About Agra</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-5">The Taj Mahal at sunrise is reason enough for the journey, but Agra rewards the curious with the red-sandstone Agra Fort and the ghost-city of Fatehpur Sikri.</p><p class="font-body-lg text-body-lg text-on-surface-variant mb-5">A popular one-day corporate day-trip — we time the drive so guests reach the East Gate before the morning crowds.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-12">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Agra_03-2016_10_Agra_Fort.jpg/1280px-Agra_03-2016_10_Agra_Fort.jpg" alt="Agra view 1" loading="lazy" class="md:col-span-2 w-full h-72 md:h-[28rem] object-cover rounded-[28px] ss-lift"/>
+<div class="grid grid-rows-2 gap-4">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg/1280px-Fatehput_Sikiri_Buland_Darwaza_gate_2010.jpg" alt="Agra view 2" loading="lazy" class="w-full h-44 md:h-[13.5rem] object-cover rounded-[28px] ss-lift"/>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Mehtab_Bagh_facing_Taj_Mahal.JPG/1280px-Mehtab_Bagh_facing_Taj_Mahal.JPG" alt="Agra view 3" loading="lazy" class="w-full h-44 md:h-[13.5rem] object-cover rounded-[28px] ss-lift"/>
+</div></div>
+</div></section>
+
+<!-- premium CTA band -->
+<section class="px-margin-desktop pb-section-gap bg-surface">
+<div class="max-w-container-max mx-auto bg-primary text-on-primary rounded-[40px] p-12 md:p-16 relative overflow-hidden text-center">
+<div class="absolute -top-20 -right-20 w-80 h-80 bg-secondary rounded-full opacity-10 blur-3xl"></div>
+<div class="relative">
+<h2 class="font-headline-md text-headline-md mb-4">Ready to travel to Agra?</h2>
+<p class="text-on-primary-container max-w-xl mx-auto mb-8">Tell us your dates and group size &mdash; we&rsquo;ll match the right vehicle, a verified chauffeur and a fixed, transparent fare.</p>
+<div class="flex flex-wrap gap-4 justify-center">
+<a href="contact.html" class="inline-flex items-center gap-2 bg-secondary text-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-white hover:text-primary transition-colors">Plan This Journey <span class="material-symbols-outlined">arrow_outward</span></a>
+<a href="https://wa.me/919000012345" class="inline-flex items-center gap-2 border border-white/30 text-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-white/10 transition-colors"><span class="material-symbols-outlined">chat</span> WhatsApp Us</a>
+</div></div>
 </div></section>
 
 <section class="py-section-gap px-margin-desktop bg-surface-container-low">
 <div class="max-w-container-max mx-auto">
 <h2 class="font-headline-md text-headline-md text-primary mb-10">Other Sacred Journeys</h2>
-<div class="grid grid-cols-1 md:grid-cols-3 gap-6"><a href="d-varanasi.html" class="group relative h-56 rounded-[28px] overflow-hidden block">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6"><a href="d-varanasi.html" class="group relative h-64 rounded-[28px] overflow-hidden block ss-lift">
 <img src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Kashi_Vishwanath.jpg" alt="Varanasi" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
-<div class="absolute bottom-5 left-5 text-white"><h4 class="font-bold text-lg">Varanasi</h4><p class="text-sm opacity-80">Where time flows into eternity</p></div></a><a href="d-ayodhya.html" class="group relative h-56 rounded-[28px] overflow-hidden block">
+<div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-white/15 backdrop-blur text-white text-label-sm px-3 py-1 rounded-full">Uttar Pradesh</span>
+<div class="absolute bottom-5 left-5 right-5 text-white"><h4 class="font-bold text-lg">Varanasi</h4><p class="text-sm opacity-80">Where time flows into eternity</p></div></a><a href="d-ayodhya.html" class="group relative h-64 rounded-[28px] overflow-hidden block ss-lift">
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Shri_Ram_Janambhoomi_Mandir%2C_Ayodhya_Dham.jpg/1280px-Shri_Ram_Janambhoomi_Mandir%2C_Ayodhya_Dham.jpg" alt="Ayodhya" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
-<div class="absolute bottom-5 left-5 text-white"><h4 class="font-bold text-lg">Ayodhya</h4><p class="text-sm opacity-80">The birthplace of Lord Ram</p></div></a><a href="d-haridwar.html" class="group relative h-56 rounded-[28px] overflow-hidden block">
+<div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-white/15 backdrop-blur text-white text-label-sm px-3 py-1 rounded-full">Uttar Pradesh</span>
+<div class="absolute bottom-5 left-5 right-5 text-white"><h4 class="font-bold text-lg">Ayodhya</h4><p class="text-sm opacity-80">The birthplace of Lord Ram</p></div></a><a href="d-haridwar.html" class="group relative h-64 rounded-[28px] overflow-hidden block ss-lift">
 <img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Evening_view_of_Har-ki-Pauri%2C_Haridwar.jpg" alt="Haridwar" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
-<div class="absolute bottom-5 left-5 text-white"><h4 class="font-bold text-lg">Haridwar</h4><p class="text-sm opacity-80">The gateway to the gods</p></div></a></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-white/15 backdrop-blur text-white text-label-sm px-3 py-1 rounded-full">Uttarakhand</span>
+<div class="absolute bottom-5 left-5 right-5 text-white"><h4 class="font-bold text-lg">Haridwar</h4><p class="text-sm opacity-80">The gateway to the gods</p></div></a></div>
 </div></section>
 </main>
 <!-- Footer -->
 <footer class="bg-primary text-on-primary">
 <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto">
-<div class="col-span-1 md:col-span-1">
-<div class="flex items-center gap-2 mb-8">
-<div class="bg-secondary-container p-1 rounded-lg">
-<span class="material-symbols-outlined text-on-secondary-container text-[20px]">feed</span>
-</div>
-<div class="font-display-lg text-headline-sm font-bold text-secondary-fixed">
-                        Shiv Shakti
-                    </div>
-</div>
-<p class="text-surface-variant font-body-md text-body-md mb-8">
-                    Soulful transportation services designed with devotion and delivered with absolute professional comfort since 2008.
-                </p>
+<div>
+<a href="index.html" class="flex items-center gap-2 mb-8">
+<div class="bg-secondary-container p-1 rounded-lg"><span class="material-symbols-outlined text-on-secondary-container text-[20px]">local_taxi</span></div>
+<div class="font-display-lg text-headline-sm font-bold text-secondary-fixed">Shiv Shakti</div></a>
+<p class="text-surface-variant font-body-md text-body-md mb-8">Premium transportation crafted with devotion &mdash; serving corporates and families with absolute comfort and punctuality since 2008.</p>
 <div class="flex gap-4">
-<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
-<span class="material-symbols-outlined text-[20px]">chat</span>
-</a>
-<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
-<span class="material-symbols-outlined text-[20px]">photo_camera</span>
-</a>
-<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
-<span class="material-symbols-outlined text-[20px]">group</span>
-</a>
+<a aria-label="WhatsApp" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white/10 transition-colors" href="https://wa.me/919000012345"><span class="material-symbols-outlined text-[20px]">chat</span></a>
+<a aria-label="Instagram" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white/10 transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">photo_camera</span></a>
+<a aria-label="Community" class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white/10 transition-colors" href="#"><span class="material-symbols-outlined text-[20px]">group</span></a>
 </div>
 </div>
-<div>
-<h4 class="font-bold text-lg mb-8">Explore</h4>
-<ul class="space-y-4 text-surface-variant font-label-sm text-label-sm">
-<li><a class="hover:text-white transition-opacity duration-200" href="index.html">Home</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="about.html">About Us</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="fleet.html">Fleet Gallery</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="destinations.html">Service Area</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="contact.html">Contact Us</a></li>
-</ul>
-</div>
-<div>
-<h4 class="font-bold text-lg mb-8">Journeys</h4>
-<ul class="space-y-4 text-surface-variant font-label-sm text-label-sm">
-<li><a class="hover:text-white transition-opacity duration-200" href="#">Corporate Employee Transport</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="#">Event Logistics</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="#">Outstation Roundtrips</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="#">Airport Meet &amp; Greet</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="#">Cab &amp; Driver Hire</a></li>
-</ul>
-</div>
-<div>
-<h4 class="font-bold text-lg mb-8">Reach us</h4>
+<div><h4 class="font-bold text-lg mb-8">Explore</h4>
+<ul class="space-y-4 text-surface-variant font-label-sm text-label-sm"><li><a class="hover:text-white transition-opacity duration-200" href="index.html">Home</a></li><li><a class="hover:text-white transition-opacity duration-200" href="about.html">About Us</a></li><li><a class="hover:text-white transition-opacity duration-200" href="fleet.html">Our Fleet</a></li><li><a class="hover:text-white transition-opacity duration-200" href="destinations.html">Destinations</a></li><li><a class="hover:text-white transition-opacity duration-200" href="contact.html">Contact Us</a></li></ul></div>
+<div><h4 class="font-bold text-lg mb-8">Journeys</h4>
+<ul class="space-y-4 text-surface-variant font-label-sm text-label-sm"><li><a class="hover:text-white transition-opacity duration-200 inline-flex items-center gap-1 group" href="services.html">Corporate Employee Transport<span class="material-symbols-outlined text-[14px] opacity-0 group-hover:opacity-100 -translate-x-1 group-hover:translate-x-0 transition-all">arrow_forward</span></a></li><li><a class="hover:text-white transition-opacity duration-200 inline-flex items-center gap-1 group" href="services.html">Event Logistics<span class="material-symbols-outlined text-[14px] opacity-0 group-hover:opacity-100 -translate-x-1 group-hover:translate-x-0 transition-all">arrow_forward</span></a></li><li><a class="hover:text-white transition-opacity duration-200 inline-flex items-center gap-1 group" href="destinations.html">Outstation Roundtrips<span class="material-symbols-outlined text-[14px] opacity-0 group-hover:opacity-100 -translate-x-1 group-hover:translate-x-0 transition-all">arrow_forward</span></a></li><li><a class="hover:text-white transition-opacity duration-200 inline-flex items-center gap-1 group" href="services.html">Airport Meet &amp; Greet<span class="material-symbols-outlined text-[14px] opacity-0 group-hover:opacity-100 -translate-x-1 group-hover:translate-x-0 transition-all">arrow_forward</span></a></li><li><a class="hover:text-white transition-opacity duration-200 inline-flex items-center gap-1 group" href="fleet.html">Cab &amp; Driver Hire<span class="material-symbols-outlined text-[14px] opacity-0 group-hover:opacity-100 -translate-x-1 group-hover:translate-x-0 transition-all">arrow_forward</span></a></li></ul></div>
+<div><h4 class="font-bold text-lg mb-8">Reach us</h4>
 <ul class="space-y-6 text-surface-variant font-label-sm text-label-sm">
-<li class="flex gap-4">
-<span class="material-symbols-outlined text-secondary-fixed">location_on</span>
-<span>12, Trimurti Plaza, Lake View Road,<br/>Haridwar, Uttarakhand 249401</span>
-</li>
-<li class="flex gap-4">
-<span class="material-symbols-outlined text-secondary-fixed">call</span>
-<span>+91 90000 12345</span>
-</li>
-<li class="flex gap-4">
-<span class="material-symbols-outlined text-secondary-fixed">mail</span>
-<span>yatra@shivshaktitoursandtravels.com</span>
-</li>
+<li class="flex gap-4"><span class="material-symbols-outlined text-secondary-fixed">location_on</span><span>12, Trimurti Plaza, Lake View Road,<br/>Haridwar, Uttarakhand 249401</span></li>
+<li class="flex gap-4"><span class="material-symbols-outlined text-secondary-fixed">call</span><span>+91 90000 12345</span></li>
+<li class="flex gap-4"><span class="material-symbols-outlined text-secondary-fixed">mail</span><span>yatra@shivshaktitoursandtravels.com</span></li>
 </ul>
 <div class="mt-8 flex gap-2">
-<input class="bg-white/10 border-none rounded-lg px-4 py-2 w-full text-sm outline-none focus:ring-1 focus:ring-secondary" placeholder="Email for offers" type="email"/>
-<button class="bg-secondary text-white w-10 h-10 rounded-lg flex items-center justify-center shrink-0">
-<span class="material-symbols-outlined">arrow_forward</span>
-</button>
-</div>
-</div>
+<input aria-label="Email for offers" class="bg-white/10 border-none rounded-lg px-4 py-2 w-full text-sm outline-none focus:ring-1 focus:ring-secondary" placeholder="Email for offers" type="email"/>
+<button class="bg-secondary text-white w-10 h-10 rounded-lg flex items-center justify-center shrink-0 hover:bg-secondary-fixed-dim transition-colors"><span class="material-symbols-outlined">arrow_forward</span></button>
+</div></div>
 </div>
 <div class="border-t border-white/10 px-margin-desktop py-8 max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-surface-variant text-label-sm">
-<p>© 2026 Shiv Shakti Tours &amp; Travels. All rights reserved.</p>
-<p class="flex items-center gap-2 italic">Crafted with devotion in Haridwar, Bharat <span class="material-symbols-outlined text-secondary-fixed text-[16px]">eco</span></p>
+<p>&copy; 2026 Shiv Shakti Tours &amp; Travels. All rights reserved.</p>
+<p class="flex items-center gap-2 italic">Crafted with devotion in Haridwar, Bharat <span class="material-symbols-outlined text-secondary-fixed text-[16px]">spa</span></p>
 </div>
 </footer>
 <script src="assets/motion.js"></script>
+<script src="assets/splash.js"></script>
 </body></html>

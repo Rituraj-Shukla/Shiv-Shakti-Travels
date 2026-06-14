@@ -57,6 +57,17 @@ def wiki_img(title, size=1000):
 def img(title, fb):
     return wiki_img(title) or FB[fb]
 
+def hi_res(url, w=1600):
+    """Bump a Wikimedia thumbnail to a larger width for a crisp hero."""
+    if not url:
+        return url
+    m = re.search(r'/(\d{2,4})px-', url)
+    if m and int(m.group(1)) < w:
+        return url.replace(m.group(0), "/%dpx-" % w)
+    if "images.unsplash.com" in url:
+        return re.sub(r'w=\d+', "w=1600", url)
+    return url
+
 # =====================================================================
 # DATA — DESTINATIONS (16). hero + 3 gallery titles each.
 # =====================================================================
@@ -296,54 +307,71 @@ open(os.path.join(ROOT, "destinations.html"), "w", encoding="utf-8").write(
 # =====================================================================
 # d-<slug>.html  (one per destination, NOT in navbar)
 # =====================================================================
-def related_strip(cur):
-    others = [d for d in DEST if d["slug"] != cur][:0]  # placeholder
-    return others
-
 def detail_page(d, alld):
     rel = [x for x in alld if x["slug"] != d["slug"]]
     rel = rel[:3] if alld.index(d) < len(alld) - 3 else rel[-3:]
-    gal_imgs = [d["_hero"]] + d["_gal"]
     facts = [("distance", "Distance", d["dist"].replace("From Haridwar · ", "")),
              ("schedule", "Drive Time", d["drive"]),
              ("wb_sunny", "Best Season", d["best"]),
              ("directions_car", "Suggested Car", d["car"])]
-    facts_html = "".join(f'''<div class="flex items-center gap-4 py-4 border-b border-outline-variant last:border-0">
-<span class="material-symbols-outlined text-secondary">{ic}</span>
-<div><div class="text-label-sm text-on-surface-variant uppercase tracking-wide">{lbl}</div>
+    facts_html = "".join(f'''<div class="flex-1 min-w-[150px] flex items-center gap-4 px-6 py-5">
+<span class="material-symbols-outlined text-secondary text-3xl">{ic}</span>
+<div><div class="text-label-sm text-on-surface-variant uppercase tracking-wide text-[11px]">{lbl}</div>
 <div class="font-bold text-primary">{val}</div></div></div>''' for ic, lbl, val in facts)
-    about_html = "".join(f'<p class="font-body-md text-body-md text-on-surface-variant mb-4">{p}</p>' for p in d["about"])
-    thumbs = "".join(f'<img src="{g}" alt="{d["name"]} view {i+1}" loading="lazy" class="w-full h-40 md:h-48 object-cover rounded-2xl ss-lift"/>' for i, g in enumerate(d["_gal"]))
-    rel_html = "".join(f'''<a href="d-{r['slug']}.html" class="group relative h-56 rounded-[28px] overflow-hidden block">
+    about_html = "".join(f'<p class="font-body-lg text-body-lg text-on-surface-variant mb-5">{p}</p>' for p in d["about"])
+    g = d["_gal"]
+    # large editorial gallery (1 wide + 2 stacked)
+    gallery = f'''<div class="grid grid-cols-1 md:grid-cols-3 gap-4 mt-12">
+<img src="{hi_res(g[0],1200)}" alt="{d['name']} view 1" loading="lazy" class="md:col-span-2 w-full h-72 md:h-[28rem] object-cover rounded-[28px] ss-lift"/>
+<div class="grid grid-rows-2 gap-4">
+<img src="{hi_res(g[1],900)}" alt="{d['name']} view 2" loading="lazy" class="w-full h-44 md:h-[13.5rem] object-cover rounded-[28px] ss-lift"/>
+<img src="{hi_res(g[2],900)}" alt="{d['name']} view 3" loading="lazy" class="w-full h-44 md:h-[13.5rem] object-cover rounded-[28px] ss-lift"/>
+</div></div>''' if len(g) >= 3 else ""
+    rel_html = "".join(f'''<a href="d-{r['slug']}.html" class="group relative h-64 rounded-[28px] overflow-hidden block ss-lift">
 <img src="{r['_hero']}" alt="{r['name']}" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
-<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
-<div class="absolute bottom-5 left-5 text-white"><h4 class="font-bold text-lg">{r['name']}</h4><p class="text-sm opacity-80">{r['tagline']}</p></div></a>''' for r in rel)
+<div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-white/15 backdrop-blur text-white text-label-sm px-3 py-1 rounded-full">{r['region']}</span>
+<div class="absolute bottom-5 left-5 right-5 text-white"><h4 class="font-bold text-lg">{r['name']}</h4><p class="text-sm opacity-80">{r['tagline']}</p></div></a>''' for r in rel)
 
     body = f'''<main>
-<section class="relative h-[60vh] min-h-[420px] overflow-hidden">
-<img src="{d['_hero']}" alt="{d['name']}" class="absolute inset-0 w-full h-full object-cover"/>
-<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/40 to-transparent"></div>
+<section class="relative h-[72vh] min-h-[480px] overflow-hidden">
+<img src="{hi_res(d['_hero'],1800)}" alt="{d['name']}" class="absolute inset-0 w-full h-full object-cover"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-primary/45 to-primary/10"></div>
 <div class="absolute inset-0 flex items-end">
-<div class="max-w-container-max mx-auto w-full px-margin-desktop pb-12">
-<a href="destinations.html" class="inline-flex items-center gap-2 text-white/80 hover:text-white mb-5 text-label-lg"><span class="material-symbols-outlined">arrow_back</span> All Destinations</a>
-<span class="block font-label-lg text-label-lg text-secondary-fixed tracking-widest uppercase mb-3">{d['region']}</span>
-<h1 class="font-display-lg text-display-lg md:text-[64px] md:leading-[70px] text-white max-w-3xl">{d['name']}: <span class="italic font-normal">{d['tagline']}</span></h1>
+<div class="max-w-container-max mx-auto w-full px-margin-desktop pb-16">
+<a href="destinations.html" class="inline-flex items-center gap-2 text-white/80 hover:text-white mb-6 text-label-lg"><span class="material-symbols-outlined">arrow_back</span> All Destinations</a>
+<span class="flex items-center gap-3 mb-4"><span class="w-8 h-[1px] bg-secondary-fixed"></span><span class="font-label-lg text-label-lg text-secondary-fixed tracking-widest uppercase">{d['region']}</span></span>
+<h1 class="font-display-lg text-display-lg md:text-[68px] md:leading-[72px] text-white max-w-3xl">{d['name']}</h1>
+<p class="font-body-lg text-body-lg text-white/85 italic mt-4 max-w-xl">{d['tagline']}</p>
 </div></div></section>
 
+<!-- floating stats strip -->
+<section class="px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto -mt-12 relative z-10">
+<div class="bg-surface-container-lowest rounded-[28px] shadow-xl border border-outline-variant flex flex-wrap divide-y md:divide-y-0 md:divide-x divide-outline-variant overflow-hidden">{facts_html}</div>
+</div></section>
+
 <section class="py-section-gap px-margin-desktop bg-surface">
-<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-3 gap-12">
-<div class="lg:col-span-2">
-<h2 class="font-headline-md text-headline-md text-primary mb-6">About {d['name']}</h2>
+<div class="max-w-container-max mx-auto">
+<div class="max-w-3xl">
+<span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">The Journey</span>
+<h2 class="font-headline-md text-headline-md text-primary mt-3 mb-6">About {d['name']}</h2>
 {about_html}
-<div class="grid grid-cols-3 gap-4 mt-8">{thumbs}</div>
 </div>
-<aside class="lg:col-span-1">
-<div class="bg-surface-container-low rounded-3xl border border-outline-variant p-8 sticky top-28">
-<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Journey Facts</h3>
-<div class="mb-6">{facts_html}</div>
-<a href="contact.html" class="w-full inline-flex justify-center items-center gap-2 bg-secondary text-white font-bold py-4 rounded-xl hover:bg-primary transition-colors mb-3">Book This Trip <span class="material-symbols-outlined">arrow_forward</span></a>
-<a href="fleet.html" class="w-full inline-flex justify-center items-center gap-2 border border-outline-variant text-primary font-bold py-4 rounded-xl hover:bg-surface-container transition-colors">Choose a Vehicle</a>
-</div></aside>
+{gallery}
+</div></section>
+
+<!-- premium CTA band -->
+<section class="px-margin-desktop pb-section-gap bg-surface">
+<div class="max-w-container-max mx-auto bg-primary text-on-primary rounded-[40px] p-12 md:p-16 relative overflow-hidden text-center">
+<div class="absolute -top-20 -right-20 w-80 h-80 bg-secondary rounded-full opacity-10 blur-3xl"></div>
+<div class="relative">
+<h2 class="font-headline-md text-headline-md mb-4">Ready to travel to {d['name']}?</h2>
+<p class="text-on-primary-container max-w-xl mx-auto mb-8">Tell us your dates and group size &mdash; we&rsquo;ll match the right vehicle, a verified chauffeur and a fixed, transparent fare.</p>
+<div class="flex flex-wrap gap-4 justify-center">
+<a href="contact.html" class="inline-flex items-center gap-2 bg-secondary text-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-white hover:text-primary transition-colors">Plan This Journey <span class="material-symbols-outlined">arrow_outward</span></a>
+<a href="https://wa.me/919000012345" class="inline-flex items-center gap-2 border border-white/30 text-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-white/10 transition-colors"><span class="material-symbols-outlined">chat</span> WhatsApp Us</a>
+</div></div>
 </div></section>
 
 <section class="py-section-gap px-margin-desktop bg-surface-container-low">
@@ -362,12 +390,15 @@ for d in DEST:
 # fleet.html  (24 cars, grouped)
 # =====================================================================
 CLASSES = ["Hatchback", "Sedan", "SUV", "Tempo / Van", "Luxury"]
+CLS_ICON = {"Hatchback":"directions_car","Sedan":"directions_car","SUV":"airport_shuttle","Tempo / Van":"airport_shuttle","Luxury":"diamond"}
+def cslug(cls): return cls.lower().replace(" / ", "-").replace(" ", "-")
+
 def car_card(c):
-    badge = f'<div class="absolute top-4 right-4 bg-primary text-white text-label-sm px-3 py-1 rounded-full">{c["tag"]}</div>' if c["tag"] else ""
+    badge = f'<div class="absolute top-4 right-4 bg-primary text-white text-label-sm px-3 py-1 rounded-full shadow">{c["tag"]}</div>' if c["tag"] else ""
     specs = "".join(f'''<span class="flex items-center gap-1 text-label-sm text-on-surface-variant bg-surface-container px-3 py-1 rounded-full">
 <span class="material-symbols-outlined text-[16px]">{ic}</span> {v}</span>''' for ic, v in
         [("local_gas_station", c["fuel"]), ("airline_seat_recline_normal", f'{c["seats"]} Seats'), ("work", f'{c["bags"]} Bags'), ("ac_unit", "AC")])
-    return f'''<div class="bg-surface-container-lowest rounded-3xl border border-outline-variant overflow-hidden group hover:border-secondary transition-colors ss-lift">
+    return f'''<div class="ss-car bg-surface-container-lowest rounded-3xl border border-outline-variant overflow-hidden group hover:border-secondary transition-colors ss-lift" data-ss-class="{cslug(c['cls'])}">
 <div class="aspect-video relative overflow-hidden bg-surface-container">
 <img src="{c['_img']}" alt="{c['name']}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"/>
 {badge}
@@ -377,43 +408,52 @@ def car_card(c):
 <div class="flex justify-between items-start mb-1">
 <h3 class="font-headline-sm text-headline-sm text-primary">{c['name']}</h3>
 <div class="flex items-center gap-1 text-secondary"><span class="material-symbols-outlined text-[18px]">star</span><span class="font-bold">{c['rate']}</span></div></div>
-<p class="text-label-sm text-on-surface-variant mb-5">{c['year']} Model · {c['fuel']}</p>
+<p class="text-label-sm text-on-surface-variant mb-5">{c['year']} Model &middot; {c['fuel']}</p>
 <div class="flex flex-wrap gap-2 mb-6">{specs}</div>
 <div class="flex items-center justify-between">
 <div><span class="font-bold text-primary text-lg">{c['price']}</span><span class="text-label-sm text-on-surface-variant"> + taxes</span></div>
-<a href="contact.html" class="px-5 py-3 bg-primary text-white rounded-xl font-bold text-label-lg hover:bg-secondary transition-colors">Select</a>
+<a href="contact.html" class="px-5 py-3 bg-primary text-white rounded-xl font-bold text-label-lg hover:bg-secondary transition-colors">Reserve</a>
 </div></div></div>'''
 
-def class_section(cls):
-    cars = [c for c in CARS if c["cls"] == cls]
-    return f'''<div class="mb-16">
-<div class="flex items-center gap-4 mb-8"><h2 class="font-headline-md text-headline-md text-primary">{cls}</h2>
-<span class="text-label-sm text-on-surface-variant bg-surface-container px-3 py-1 rounded-full">{len(cars)} models</span>
-<div class="flex-1 h-[1px] bg-outline-variant"></div></div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">{''.join(car_card(c) for c in cars)}</div></div>'''
+def chip(label, slug, active=False):
+    cls = ("bg-primary text-white border-primary" if active
+           else "bg-surface-container-lowest text-primary border-outline-variant hover:border-secondary")
+    cnt = len(CARS) if slug == "all" else len([c for c in CARS if cslug(c["cls"]) == slug])
+    return f'''<button type="button" data-ss-filter="{slug}" class="ss-chip {cls} border font-label-lg text-label-lg px-5 py-2.5 rounded-full transition-colors flex items-center gap-2">{label}<span class="text-[11px] opacity-70">{cnt}</span></button>'''
 
+chips = chip("All Vehicles", "all", True) + "".join(chip(cl, cslug(cl)) for cl in CLASSES)
+hero_car = [c['_img'] for c in CARS if c['name']=='Toyota Fortuner'][0]
 fleet_body = f'''<main>
-<section class="bg-[#FFFBF5] py-16 md:py-20 px-margin-desktop">
-<div class="max-w-container-max mx-auto grid md:grid-cols-2 gap-10 items-center">
-<div>
-<div class="flex items-center gap-3 mb-5"><span class="w-10 h-[1px] bg-secondary"></span><span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">The Fleet · {len(CARS)} Vehicles</span></div>
-<h1 class="font-display-lg text-display-lg md:text-[56px] md:leading-[64px] text-primary mb-6">A Vehicle for <span class="italic font-normal text-secondary">Every Journey</span></h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant">From economical CNG hatchbacks for the daily commute to chauffeured Mercedes for the wedding day — every car is GPS-tracked, insured, sanitised and maintained to a single high standard.</p>
-<div class="flex flex-wrap gap-3 mt-8">{''.join(f'<span class="px-4 py-2 rounded-full border border-outline-variant text-primary font-label-lg text-label-lg">{cl}</span>' for cl in CLASSES)}</div>
-</div>
-<div class="relative"><img src="{[c['_img'] for c in CARS if c['name']=='Toyota Fortuner'][0]}" alt="Premium fleet" class="rounded-[40px] border-[10px] border-white shadow-xl w-full aspect-[4/3] object-cover"/>
-<div class="absolute -bottom-6 -left-6 bg-primary text-white p-6 rounded-2xl shadow-lg"><div class="text-3xl font-bold text-secondary-fixed">200+</div><div class="text-label-sm">Managed Vehicles</div></div></div>
-</div></section>
+<section class="relative overflow-hidden bg-primary text-on-primary">
+<img src="{hi_res(hero_car,1800)}" alt="" class="absolute inset-0 w-full h-full object-cover opacity-25"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary via-primary/90 to-primary/40"></div>
+<div class="relative max-w-container-max mx-auto px-margin-desktop py-20 md:py-28">
+<div class="flex items-center gap-3 mb-5"><span class="w-10 h-[1px] bg-secondary-fixed"></span><span class="font-label-lg text-label-lg text-secondary-fixed tracking-widest uppercase">The Fleet &middot; {len(CARS)} Vehicles</span></div>
+<h1 class="font-display-lg text-display-lg md:text-[64px] md:leading-[68px] max-w-3xl">A Vehicle for <span class="italic font-normal text-secondary-fixed">Every Journey</span></h1>
+<p class="font-body-lg text-body-lg text-on-primary-container/90 max-w-2xl mt-6">From economical CNG hatchbacks to a chauffeured Mercedes for the wedding day &mdash; every car is GPS-tracked, insured, sanitised and maintained to one premium standard.</p>
+<div class="flex flex-wrap gap-6 mt-10">
+<div><div class="text-3xl font-bold text-secondary-fixed">200+</div><div class="text-label-sm uppercase tracking-wide text-on-primary-container/80">Managed Cars</div></div>
+<div><div class="text-3xl font-bold text-secondary-fixed">5</div><div class="text-label-sm uppercase tracking-wide text-on-primary-container/80">Vehicle Classes</div></div>
+<div><div class="text-3xl font-bold text-secondary-fixed">24/7</div><div class="text-label-sm uppercase tracking-wide text-on-primary-container/80">On Call</div></div>
+</div></div></section>
 
 <section class="py-section-gap px-margin-desktop bg-surface">
-<div class="max-w-container-max mx-auto">{''.join(class_section(cl) for cl in CLASSES)}</div></section>
+<div class="max-w-container-max mx-auto" data-ss-fleet>
+<div class="sticky top-[72px] z-30 bg-surface/90 backdrop-blur-md py-4 -mx-2 px-2 mb-10 rounded-2xl">
+<div class="flex flex-wrap items-center gap-3">
+<span class="material-symbols-outlined text-on-surface-variant mr-1">filter_list</span>
+{chips}
+</div></div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" data-ss-grid>{''.join(car_card(c) for c in CARS)}</div>
+<p class="hidden text-center text-on-surface-variant py-16" data-ss-empty>No vehicles in this class yet.</p>
+</div></section>
 
 <section class="px-margin-desktop pb-section-gap bg-surface">
 <div class="max-w-container-max mx-auto bg-primary text-on-primary rounded-[40px] p-12 grid md:grid-cols-2 gap-10 items-center relative overflow-hidden">
 <div class="absolute -bottom-16 -left-16 w-72 h-72 bg-secondary rounded-full opacity-10 blur-3xl"></div>
 <div class="relative"><h2 class="font-headline-md text-headline-md mb-4">Need 20, 50 or 400 cars?</h2>
-<p class="text-on-primary-container">We run dedicated corporate fleets — managing employee transport and event logistics at scale through our verified vendor network, with a single monthly invoice and a live tracking dashboard.</p></div>
-<div class="relative flex md:justify-end"><a href="contact.html" class="inline-flex items-center gap-2 bg-secondary text-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-white hover:text-primary transition-colors">Talk to Corporate Desk <span class="material-symbols-outlined">arrow_forward</span></a></div>
+<p class="text-on-primary-container">We run dedicated corporate fleets &mdash; managing employee transport and event logistics at scale through our verified vendor network, with a single monthly invoice and a live tracking dashboard.</p></div>
+<div class="relative flex md:justify-end"><a href="contact.html" class="inline-flex items-center gap-2 bg-secondary text-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-white hover:text-primary transition-colors">Talk to Corporate Desk <span class="material-symbols-outlined">arrow_outward</span></a></div>
 </div></section>
 </main>'''
 

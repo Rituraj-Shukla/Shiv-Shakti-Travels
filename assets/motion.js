@@ -25,6 +25,33 @@
       });
     }
 
+    /* ---------- fleet class filter ---------- */
+    var fleet = document.querySelector("[data-ss-fleet]");
+    if (fleet) {
+      var chips = fleet.querySelectorAll(".ss-chip");
+      var cars = fleet.querySelectorAll(".ss-car");
+      var empty = fleet.querySelector("[data-ss-empty]");
+      var ON = ["bg-primary", "text-white", "border-primary"];
+      var OFF = ["bg-surface-container-lowest", "text-primary", "border-outline-variant", "hover:border-secondary"];
+      function setChip(btn, on) {
+        (on ? OFF : ON).forEach(function (c) { btn.classList.remove(c); });
+        (on ? ON : OFF).forEach(function (c) { btn.classList.add(c); });
+      }
+      chips.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var f = btn.getAttribute("data-ss-filter");
+          chips.forEach(function (b) { setChip(b, b === btn); });
+          var shown = 0;
+          cars.forEach(function (car) {
+            var match = f === "all" || car.getAttribute("data-ss-class") === f;
+            car.style.display = match ? "" : "none";
+            if (match) { shown++; car.classList.remove("in"); void car.offsetWidth; car.classList.add("in"); }
+          });
+          if (empty) empty.classList.toggle("hidden", shown > 0);
+        });
+      });
+    }
+
     /* ---------- scroll progress bar ---------- */
     if (!reduce) {
       var bar = document.createElement("div");
