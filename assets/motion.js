@@ -14,6 +14,17 @@
   }
 
   ready(function () {
+    /* ---------- mobile nav toggle ---------- */
+    var mb = document.getElementById("ss-menu-btn");
+    var mm = document.getElementById("ss-mobile-menu");
+    if (mb && mm) {
+      mb.addEventListener("click", function () {
+        mm.classList.toggle("hidden");
+        mb.querySelector(".material-symbols-outlined").textContent =
+          mm.classList.contains("hidden") ? "menu" : "close";
+      });
+    }
+
     /* ---------- scroll progress bar ---------- */
     if (!reduce) {
       var bar = document.createElement("div");

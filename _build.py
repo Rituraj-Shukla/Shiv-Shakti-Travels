@@ -238,8 +238,16 @@ for d in DEST:
     d["_hero"] = img(d["hero"], d["fb"])
     d["_gal"] = [img(t, d["fb"]) for t in d["gal"]]
 print("Resolving car images...")
+FP = "https://commons.wikimedia.org/wiki/Special:FilePath/%s?width=1100"
+# direct overrides where the Wikipedia lead image is an old generation or wrong model
+CAR_IMG_OVERRIDE = {
+    "Maruti Suzuki WagonR": FP % urllib.parse.quote("2020 Maruti Suzuki Wagon R VXi (O) (India) front view.png"),
+    "Tata Safari":          FP % urllib.parse.quote("Tata Safari 4x4 front.jpg"),
+    "Kia Carens":           FP % urllib.parse.quote("KIA CARENS (UN) China.jpg"),
+    "Toyota Innova Crysta": FP % urllib.parse.quote("Toyota Innova Crysta 2.4 Z front right.jpg"),
+}
 for c in CARS:
-    c["_img"] = img(c["title"], c["fb"])
+    c["_img"] = CAR_IMG_OVERRIDE.get(c["name"]) or img(c["title"], c["fb"])
 
 # =====================================================================
 # destinations.html

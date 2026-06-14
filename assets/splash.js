@@ -4,7 +4,7 @@
   "use strict";
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (reduce) return;
-  try { if (sessionStorage.getItem("ss_splash_seen")) return; } catch (e) {}
+  // plays on every home-page load / refresh (no session gate)
 
   // greetings — Namaste first, then a quick world tour, kept short & snappy
   var GREETS = ["नमस्ते", "Hello", "ਸਤ ਸ੍ਰੀ ਅਕਾਲ", "নমস্কার", "வணக்கம்", "નમસ્તે"];

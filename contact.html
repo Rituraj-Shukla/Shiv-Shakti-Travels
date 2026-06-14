@@ -3,7 +3,7 @@
 <html class="scroll-smooth" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Contact Us - Shiv Shakti Travels</title>
+<title>Contact Us | Shiv Shakti Tours &amp; Travels</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
@@ -112,38 +112,26 @@
 <link rel="stylesheet" href="assets/motion.css"/>
 </head>
 <body class="bg-background text-on-surface font-body-md">
-<!-- Top Navigation -->
-<nav class="bg-surface border-b border-outline-variant docked full-width top-0 sticky z-50">
-<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<!-- Header / Navigation -->
+<header class="sticky top-0 z-50 bg-surface border-b border-outline-variant">
+<nav class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<a href="index.html" class="flex items-center gap-2">
+<div class="bg-primary p-2 rounded-lg"><span class="material-symbols-outlined text-on-primary">local_taxi</span></div>
+<div class="font-display-lg text-headline-sm font-bold text-primary">Shiv Shakti <span class="text-secondary">Travels</span></div>
+</a>
+<ul class="hidden md:flex items-center gap-8"><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="index.html">Home</a></li><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="about.html">About Us</a></li><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="fleet.html">Fleet</a></li><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="destinations.html">Destinations</a></li><li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="services.html">Services</a></li><li><a class="font-label-lg text-label-lg text-primary font-bold border-b-2 border-secondary pb-1" href="contact.html">Contact</a></li></ul>
 <div class="flex items-center gap-3">
-<div class="w-10 h-10 bg-primary-container rounded flex items-center justify-center text-secondary-fixed">
-<span class="material-symbols-outlined">temple_hindu</span>
-</div>
-<span class="font-display-lg text-headline-sm font-bold text-primary">Shiv Shakti Travels</span>
-</div>
-<div class="hidden md:flex gap-8 items-center">
-<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="index.html">Home</a>
-<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="about.html">About Us</a>
-<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="services.html">Tour Packages</a>
-<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="destinations.html">Gallery</a>
-<a class="font-label-lg text-label-lg text-primary font-bold border-b-2 border-secondary pb-1" href="contact.html">Contact</a>
-</div>
-<div class="flex items-center gap-6">
-<div class="hidden lg:flex items-center gap-3 text-primary">
-<div class="w-10 h-10 bg-surface-container rounded-full flex items-center justify-center">
-<span class="material-symbols-outlined">call</span>
-</div>
-<div>
-<p class="text-label-sm font-label-sm text-on-surface-variant uppercase">Talk to a Planner</p>
-<p class="text-label-lg font-label-lg font-bold">+91 90000 12345</p>
-</div>
-</div>
-<button class="bg-secondary-container text-on-secondary-container px-6 py-3 rounded-full font-label-lg text-label-lg font-bold shadow-sm hover:shadow-md active:scale-95 transition-all">
-                    Plan My Trip
-                </button>
-</div>
+<div class="hidden lg:flex flex-col items-end">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-widest">Talk to a Planner</span>
+<span class="font-bold text-primary">+91 90000 12345</span></div>
+<a href="contact.html" class="hidden sm:inline-block bg-secondary-container text-on-secondary-container font-label-lg text-label-lg px-6 py-3 rounded-full hover:scale-95 transition-transform duration-200 shadow-sm">Book a Cab</a>
+<button id="ss-menu-btn" aria-label="Open menu" class="md:hidden w-10 h-10 flex items-center justify-center rounded-lg text-primary hover:bg-surface-container"><span class="material-symbols-outlined">menu</span></button>
 </div>
 </nav>
+<div id="ss-mobile-menu" class="md:hidden hidden border-t border-outline-variant bg-surface px-margin-mobile py-3">
+<ul class="flex flex-col gap-1"><li><a class="block py-2.5 px-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors" href="index.html">Home</a></li><li><a class="block py-2.5 px-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors" href="about.html">About Us</a></li><li><a class="block py-2.5 px-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors" href="fleet.html">Fleet</a></li><li><a class="block py-2.5 px-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors" href="destinations.html">Destinations</a></li><li><a class="block py-2.5 px-3 rounded-lg text-on-surface-variant hover:bg-surface-container transition-colors" href="services.html">Services</a></li><li><a class="block py-2.5 px-3 rounded-lg bg-secondary-container text-on-secondary-container font-bold" href="contact.html">Contact</a></li></ul>
+</div>
+</header>
 <main class="hero-gradient">
 <!-- Hero Header -->
 <section class="px-margin-desktop py-section-gap max-w-container-max mx-auto text-center">
