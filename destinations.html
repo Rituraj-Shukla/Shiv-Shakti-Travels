@@ -1,480 +1,464 @@
 <!DOCTYPE html>
-
 <html class="scroll-smooth" lang="en"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Destinations | Shiv Shakti Travels</title>
+<title>Popular Destinations | Shiv Shakti Tours &amp; Travels</title>
 <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
 <script id="tailwind-config">
-      tailwind.config = {
-        darkMode: "class",
-        theme: {
-          extend: {
-            "colors": {
-                    "primary-fixed": "#bfe9fc",
-                    "error-container": "#ffdad6",
-                    "on-secondary-fixed": "#241a00",
-                    "on-tertiary-fixed": "#001e2b",
-                    "tertiary-fixed": "#c0e8ff",
-                    "on-secondary-fixed-variant": "#574500",
-                    "primary": "#002632",
-                    "on-primary": "#ffffff",
-                    "on-tertiary-fixed-variant": "#004d66",
-                    "on-tertiary-container": "#6da9c7",
-                    "secondary": "#735c00",
-                    "secondary-fixed-dim": "#e9c349",
-                    "on-surface": "#191c1d",
-                    "on-primary-fixed": "#001f29",
-                    "on-primary-container": "#7fa8b9",
-                    "tertiary-fixed-dim": "#92cfee",
-                    "inverse-surface": "#2e3132",
-                    "surface-container-high": "#e7e8e9",
-                    "primary-container": "#0f3d4c",
-                    "surface": "#f8f9fa",
-                    "primary-fixed-dim": "#a3cddf",
-                    "secondary-container": "#fed65b",
-                    "tertiary-container": "#003d52",
-                    "secondary-fixed": "#ffe088",
-                    "surface-container": "#edeeef",
-                    "surface-variant": "#e1e3e4",
-                    "surface-container-lowest": "#ffffff",
-                    "error": "#ba1a1a",
-                    "inverse-primary": "#a3cddf",
-                    "surface-tint": "#3b6474",
-                    "on-error-container": "#93000a",
-                    "surface-container-highest": "#e1e3e4",
-                    "outline-variant": "#c1c7cb",
-                    "inverse-on-surface": "#f0f1f2",
-                    "surface-container-low": "#f3f4f5",
-                    "surface-bright": "#f8f9fa",
-                    "on-tertiary": "#ffffff",
-                    "surface-dim": "#d9dadb",
-                    "on-surface-variant": "#41484b",
-                    "on-background": "#191c1d",
-                    "on-secondary-container": "#745c00",
-                    "outline": "#71787c",
-                    "tertiary": "#002634",
-                    "on-error": "#ffffff",
-                    "on-primary-fixed-variant": "#224c5b",
-                    "background": "#f8f9fa",
-                    "on-secondary": "#ffffff"
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "primary-fixed": "#bfe9fc",
+                        "error-container": "#ffdad6",
+                        "on-secondary-fixed": "#241a00",
+                        "on-tertiary-fixed": "#001e2b",
+                        "tertiary-fixed": "#c0e8ff",
+                        "on-secondary-fixed-variant": "#574500",
+                        "primary": "#002632",
+                        "on-primary": "#ffffff",
+                        "on-tertiary-fixed-variant": "#004d66",
+                        "on-tertiary-container": "#6da9c7",
+                        "secondary": "#735c00",
+                        "secondary-fixed-dim": "#e9c349",
+                        "on-surface": "#191c1d",
+                        "on-primary-fixed": "#001f29",
+                        "on-primary-container": "#7fa8b9",
+                        "tertiary-fixed-dim": "#92cfee",
+                        "inverse-surface": "#2e3132",
+                        "surface-container-high": "#e7e8e9",
+                        "primary-container": "#0f3d4c",
+                        "surface": "#f8f9fa",
+                        "primary-fixed-dim": "#a3cddf",
+                        "secondary-container": "#fed65b",
+                        "tertiary-container": "#003d52",
+                        "secondary-fixed": "#ffe088",
+                        "surface-container": "#edeeef",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container-lowest": "#ffffff",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#a3cddf",
+                        "surface-tint": "#3b6474",
+                        "on-error-container": "#93000a",
+                        "surface-container-highest": "#e1e3e4",
+                        "outline-variant": "#c1c7cb",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-bright": "#f8f9fa",
+                        "on-tertiary": "#ffffff",
+                        "surface-dim": "#d9dadb",
+                        "on-surface-variant": "#41484b",
+                        "on-background": "#191c1d",
+                        "on-secondary-container": "#745c00",
+                        "outline": "#71787c",
+                        "tertiary": "#002634",
+                        "on-error": "#ffffff",
+                        "on-primary-fixed-variant": "#224c5b",
+                        "background": "#f8f9fa",
+                        "on-secondary": "#ffffff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "80px",
+                        "base": "8px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "64px",
+                        "container-max": "1280px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "display-lg": ["Plus Jakarta Sans"],
+                        "label-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "headline-sm": ["Plus Jakarta Sans"],
+                        "label-sm": ["Inter"],
+                        "headline-md": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+                    }
+                },
             },
-            "borderRadius": {
-                    "DEFAULT": "0.25rem",
-                    "lg": "0.5rem",
-                    "xl": "0.75rem",
-                    "full": "9999px"
-            },
-            "spacing": {
-                    "section-gap": "80px",
-                    "base": "8px",
-                    "margin-mobile": "16px",
-                    "margin-desktop": "64px",
-                    "container-max": "1280px",
-                    "gutter": "24px"
-            },
-            "fontFamily": {
-                    "display-lg-desktop": ["Plus Jakarta Sans"],
-                    "label-lg": ["Inter"],
-                    "body-md": ["Inter"],
-                    "body-lg": ["Inter"],
-                    "headline-sm": ["Plus Jakarta Sans"],
-                    "display-lg": ["Plus Jakarta Sans"],
-                    "label-sm": ["Inter"],
-                    "headline-md": ["Plus Jakarta Sans"]
-            },
-            "fontSize": {
-                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
-                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
-                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
-                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
-                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
-                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
-                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
-                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
-            }
-          },
-        },
-      }
+        }
     </script>
 <style>
         .material-symbols-outlined {
             font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
-            display: inline-block;
             vertical-align: middle;
         }
-        .card-hover-effect {
-            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: 24px;
         }
-        .card-hover-effect:hover {
-            transform: translateY(-8px);
-            box-shadow: 0px 12px 30px rgba(15, 61, 76, 0.12);
+        .hero-mask {
+            clip-path: ellipse(80% 100% at 50% 0%);
         }
-        .text-balance {
-            text-wrap: balance;
+        .arch-image {
+            clip-path: path('M0,100 C0,44.77 44.77,0 100,0 L100,0 C155.23,0 200,44.77 200,100 L200,300 L0,300 Z');
         }
     </style>
 <link rel="stylesheet" href="assets/motion.css"/>
 </head>
-<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-primary">
-<header class="bg-surface dark:bg-primary-container docked full-width top-0 border-b border-outline-variant dark:border-outline sticky z-50">
-<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
-<div class="flex items-center gap-3">
-<div class="w-10 h-10 bg-primary-container flex items-center justify-center rounded-lg">
-<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">temple_hindu</span>
+<body class="bg-surface text-on-surface font-body-md">
+<!-- Top Bar -->
+<div class="hidden md:flex bg-primary py-2 px-margin-desktop justify-between items-center text-on-primary font-label-sm text-label-sm">
+<div class="flex gap-6">
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">call</span> +91 90000 12345</span>
+<span class="flex items-center gap-2"><span class="material-symbols-outlined text-[16px]">mail</span> yatra@shivshaktitoursandtravels.com</span>
 </div>
-<div class="flex flex-col">
-<span class="font-display-lg text-headline-sm font-bold text-primary dark:text-primary-fixed">Shiv Shakti</span>
-<span class="text-[10px] tracking-[0.2em] font-bold uppercase text-secondary">Tours &amp; Travels</span>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+<span class="material-symbols-outlined text-[18px]">share</span>
+<span class="material-symbols-outlined text-[18px]">account_circle</span>
 </div>
 </div>
-<nav class="hidden lg:flex items-center gap-8">
-<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="index.html">Home</a>
-<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="about.html">About Us</a>
-<a class="font-label-lg text-label-lg text-primary font-bold border-b-2 border-secondary pb-1" href="services.html">Tour Packages</a>
-<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="destinations.html">Gallery</a>
-<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="contact.html">Contact</a>
-</nav>
-<div class="flex items-center gap-6">
-<div class="hidden xl:flex items-center gap-3">
-<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center">
-<span class="material-symbols-outlined text-primary">call</span>
+<!-- Header / Navigation -->
+<header class="sticky top-0 z-50 bg-surface border-b border-outline-variant">
+<nav class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<div class="bg-primary p-2 rounded-lg">
+<span class="material-symbols-outlined text-on-primary">feed</span>
 </div>
-<div class="flex flex-col">
-<span class="font-label-sm text-label-sm text-on-surface-variant">TALK TO A PLANNER</span>
+<div class="font-display-lg text-headline-sm font-bold text-primary">
+                    Shiv Shakti <span class="text-secondary">Travels</span>
+</div>
+</div>
+<ul class="hidden md:flex items-center gap-8">
+<li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="index.html">Home</a></li>
+<li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="about.html">About Us</a></li>
+<li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="fleet.html">Fleet</a></li>
+<li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="services.html">Services</a></li>
+<li><a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="contact.html">Contact</a></li>
+</ul>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex flex-col items-end">
+<span class="font-label-sm text-[10px] text-on-surface-variant uppercase tracking-widest">Talk to a Planner</span>
 <span class="font-bold text-primary">+91 90000 12345</span>
 </div>
-</div>
-<button class="bg-secondary-container hover:bg-secondary-fixed text-on-secondary-container px-6 py-3 rounded-full font-bold transition-all active:scale-95 shadow-sm">
-                    Plan My Trip
+<button class="bg-secondary-container text-on-secondary-container font-label-lg text-label-lg px-6 py-3 rounded-full hover:scale-95 transition-transform duration-200 shadow-sm">
+                    Book a Cab
                 </button>
 </div>
-</div>
+</nav>
 </header>
 <main>
-<section class="relative pt-20 pb-32 overflow-hidden">
-<div class="absolute top-0 right-0 -z-10 w-1/3 h-full opacity-20 pointer-events-none">
-<svg viewbox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
-<circle cx="350" cy="50" fill="url(#grad1)" r="150"></circle>
-<defs>
-<radialgradient cx="50%" cy="50%" fx="50%" fy="50%" id="grad1" r="50%">
-<stop offset="0%" style="stop-color:var(--secondary-fixed);stop-opacity:1"></stop>
-<stop offset="100%" style="stop-color:var(--secondary-fixed);stop-opacity:0"></stop>
-</radialgradient>
-</defs>
-</svg>
-</div>
-<div class="max-w-container-max mx-auto px-margin-desktop">
-<div class="flex flex-col items-center text-center mb-16">
-<span class="inline-block mb-4 px-4 py-1 bg-primary-fixed text-on-primary-fixed-variant rounded-full text-label-sm font-bold tracking-widest uppercase">Explore Bharat</span>
-<h1 class="font-display-lg text-display-lg text-primary max-w-3xl mb-6 text-balance">Sacred Journeys to India's Most Iconic Destinations</h1>
-<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">From the mystical ghats of Varanasi to the royal forts of Jaipur, discover the soul of India with our premium cab services and curated pilgrimages.</p>
-</div>
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-<!-- Varanasi -->
-<div class="card-hover-effect group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/30 flex flex-col h-full">
-<div class="relative h-64 overflow-hidden">
-<img alt="Varanasi" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A cinematic sunset view of the ancient ghats of Varanasi reflecting in the sacred Ganges river. Thousands of flickering oil lamps float on the water while smoke from evening rituals drifts through the warm orange light. The scene is deeply spiritual, featuring historic temples with intricate carvings in the background, embodying a timeless and mystical Indian atmosphere." src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=80"/>
-<div class="absolute top-4 left-4 bg-primary/80 backdrop-blur-md text-white px-3 py-1 rounded text-label-sm font-bold">SACRED</div>
-</div>
-<div class="p-6 flex flex-col flex-grow">
-<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Varanasi</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">The world's oldest living city, where spirituality flows with the Ganges.</p>
-<div class="flex flex-wrap gap-2 mb-8">
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">waves</span> Ganga Aarti
-                                </span>
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">temple_hindu</span> Kashi Vishwanath
-                                </span>
-</div>
-<button class="mt-auto w-full py-3 px-6 rounded-lg border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-2">
-<span class="material-symbols-outlined">directions_car</span>
-                                Inquire for Cab
-                            </button>
-</div>
-</div>
-<!-- Ayodhya -->
-<div class="card-hover-effect group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/30 flex flex-col h-full">
-<div class="relative h-64 overflow-hidden">
-<img alt="Ayodhya" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A majestic perspective of the newly constructed Shri Ram Janmabhoomi Temple in Ayodhya, showing its grand sandstone architecture and intricate spires reaching towards a clear blue sky. The lighting is bright and celebratory, emphasizing the sacred and triumphant mood of the destination. The style is clean, professional, and respectful of the religious significance." src="https://images.unsplash.com/photo-1582510003544-4d00b7f74220?auto=format&fit=crop&w=1200&q=80"/>
-<div class="absolute top-4 left-4 bg-primary/80 backdrop-blur-md text-white px-3 py-1 rounded text-label-sm font-bold">PILGRIMAGE</div>
-</div>
-<div class="p-6 flex flex-col flex-grow">
-<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Ayodhya</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">Step into the divine birthplace of Lord Rama and experience the spiritual awakening.</p>
-<div class="flex flex-wrap gap-2 mb-8">
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">star</span> Ram Mandir
-                                </span>
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">home</span> Hanumangarhi
-                                </span>
-</div>
-<button class="mt-auto w-full py-3 px-6 rounded-lg border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-2">
-<span class="material-symbols-outlined">directions_car</span>
-                                Inquire for Cab
-                            </button>
-</div>
-</div>
-<!-- Agra -->
-<div class="card-hover-effect group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/30 flex flex-col h-full">
-<div class="relative h-64 overflow-hidden">
-<img alt="Agra" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="The Taj Mahal in Agra captured during the early morning golden hour, with soft mist rising from the Yamuna River. The white marble structure glows with a pearlescent quality under the rising sun. The mood is tranquil and romantic, highlighting the symmetrical perfection and architectural brilliance of this world wonder. The composition uses the classic front-facing perspective with reflecting pools." src="https://images.unsplash.com/photo-1564507592333-c60657eea523?auto=format&fit=crop&w=1200&q=80"/>
-<div class="absolute top-4 left-4 bg-primary/80 backdrop-blur-md text-white px-3 py-1 rounded text-label-sm font-bold">HERITAGE</div>
-</div>
-<div class="p-6 flex flex-col flex-grow">
-<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Agra</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">Home to the Taj Mahal, witness the eternal symbol of love and Mughal glory.</p>
-<div class="flex flex-wrap gap-2 mb-8">
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">favorite</span> Taj Mahal
-                                </span>
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">fort</span> Agra Fort
-                                </span>
-</div>
-<button class="mt-auto w-full py-3 px-6 rounded-lg border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-2">
-<span class="material-symbols-outlined">directions_car</span>
-                                Inquire for Cab
-                            </button>
-</div>
-</div>
-<!-- Jaipur -->
-<div class="card-hover-effect group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/30 flex flex-col h-full">
-<div class="relative h-64 overflow-hidden">
-<img alt="Jaipur" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A vibrant wide-angle shot of the Hawa Mahal, the Palace of Winds in Jaipur, showcasing its unique pink terracotta walls and hundreds of tiny windows. The scene is full of life with bustling city energy, bright blue skies, and warm Rajasthan sunlight. The professional travel photography style emphasizes the geometric patterns and the distinct 'Pink City' palette." src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=1200&q=80"/>
-<div class="absolute top-4 left-4 bg-primary/80 backdrop-blur-md text-white px-3 py-1 rounded text-label-sm font-bold">ROYAL</div>
-</div>
-<div class="p-6 flex flex-col flex-grow">
-<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Jaipur</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">The Pink City of Rajasthan, where every palace tells a story of royalty.</p>
-<div class="flex flex-wrap gap-2 mb-8">
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">castle</span> Amer Fort
-                                </span>
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">shopping_bag</span> Johari Bazar
-                                </span>
-</div>
-<button class="mt-auto w-full py-3 px-6 rounded-lg border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-2">
-<span class="material-symbols-outlined">directions_car</span>
-                                Inquire for Cab
-                            </button>
-</div>
-</div>
-<!-- Delhi -->
-<div class="card-hover-effect group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/30 flex flex-col h-full">
-<div class="relative h-64 overflow-hidden">
-<img alt="Delhi" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="An impressive view of the India Gate at night, brilliantly illuminated against a dark velvet sky in New Delhi. The surrounding park is alive with soft ambient lights from street vendors and visitors. The atmosphere is patriotic and grand, reflecting the capital's blend of history and modern urban life. The photograph is crisp, high-contrast, and suitable for a premium travel brochure." src="https://images.unsplash.com/photo-1587474260584-136574528ed5?auto=format&fit=crop&w=1200&q=80"/>
-<div class="absolute top-4 left-4 bg-primary/80 backdrop-blur-md text-white px-3 py-1 rounded text-label-sm font-bold">CAPITAL</div>
-</div>
-<div class="p-6 flex flex-col flex-grow">
-<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Delhi</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">A melting pot of cultures, empires, and vibrant modern life.</p>
-<div class="flex flex-wrap gap-2 mb-8">
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">location_city</span> India Gate
-                                </span>
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">restaurant</span> Chandni Chowk
-                                </span>
-</div>
-<button class="mt-auto w-full py-3 px-6 rounded-lg border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-2">
-<span class="material-symbols-outlined">directions_car</span>
-                                Inquire for Cab
-                            </button>
-</div>
-</div>
-<!-- Haridwar -->
-<div class="card-hover-effect group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/30 flex flex-col h-full">
-<div class="relative h-64 overflow-hidden">
-<img alt="Haridwar" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A serene scene at Har Ki Pauri in Haridwar, showing pilgrims performing prayers at the edge of the crystal clear Ganges river. The lighting is that of a soft dawn, with mist hovering over the water. The surrounding temples are reflected in the river's surface, creating a peaceful, meditative mood. This professional photograph captures the purity and devotion found at this sacred gateway to the gods." src="https://i.pravatar.cc/200?img=11"/>
-<div class="absolute top-4 left-4 bg-primary/80 backdrop-blur-md text-white px-3 py-1 rounded text-label-sm font-bold">GATEWAY</div>
-</div>
-<div class="p-6 flex flex-col flex-grow">
-<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Haridwar</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">Wash away your sins at Har Ki Pauri, where the Ganges enters the plains.</p>
-<div class="flex flex-wrap gap-2 mb-8">
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">water_drop</span> Har Ki Pauri
-                                </span>
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">celebration</span> Kumbh Mela
-                                </span>
-</div>
-<button class="mt-auto w-full py-3 px-6 rounded-lg border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-2">
-<span class="material-symbols-outlined">directions_car</span>
-                                Inquire for Cab
-                            </button>
-</div>
-</div>
-<!-- Rishikesh -->
-<div class="card-hover-effect group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/30 flex flex-col h-full">
-<div class="relative h-64 overflow-hidden">
-<img alt="Rishikesh" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="The iconic Lakshman Jhula suspension bridge in Rishikesh spanning the emerald green Ganges, surrounded by lush forested hills and tiered temples. The mood is adventurous yet tranquil, with soft afternoon lighting highlighting the mist in the valley. The image captures the essence of the 'Yoga Capital of the World' through a high-resolution, balanced composition." src="https://i.pravatar.cc/200?img=12"/>
-<div class="absolute top-4 left-4 bg-primary/80 backdrop-blur-md text-white px-3 py-1 rounded text-label-sm font-bold">ADVENTURE</div>
-</div>
-<div class="p-6 flex flex-col flex-grow">
-<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Rishikesh</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">The Yoga Capital of the world, offering a perfect blend of peace and thrill.</p>
-<div class="flex flex-wrap gap-2 mb-8">
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">self_improvement</span> Yoga Retreats
-                                </span>
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">kayaking</span> River Rafting
-                                </span>
-</div>
-<button class="mt-auto w-full py-3 px-6 rounded-lg border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-2">
-<span class="material-symbols-outlined">directions_car</span>
-                                Inquire for Cab
-                            </button>
-</div>
-</div>
-<!-- Mathura -->
-<div class="card-hover-effect group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/30 flex flex-col h-full">
-<div class="relative h-64 overflow-hidden">
-<img alt="Mathura" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A vibrant, colorful scene of the Krishna Janmabhoomi Temple complex in Mathura during a festive celebration. The architecture is detailed with traditional Indian motifs, and the atmosphere is exuberant, filled with flower garlands and bright saffron flags. The lighting is warm and joyous, capturing the deep devotion and historical significance of Lord Krishna's birthplace." src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&w=1200&q=80"/>
-<div class="absolute top-4 left-4 bg-primary/80 backdrop-blur-md text-white px-3 py-1 rounded text-label-sm font-bold">DEVOTIONAL</div>
-</div>
-<div class="p-6 flex flex-col flex-grow">
-<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Mathura</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">Immerse yourself in the legends of Lord Krishna at his divine birthplace.</p>
-<div class="flex flex-wrap gap-2 mb-8">
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">spa</span> Janmabhoomi
-                                </span>
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">temple_buddhist</span> Bankey Bihari
-                                </span>
-</div>
-<button class="mt-auto w-full py-3 px-6 rounded-lg border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-2">
-<span class="material-symbols-outlined">directions_car</span>
-                                Inquire for Cab
-                            </button>
-</div>
-</div>
-<!-- Nainital -->
-<div class="card-hover-effect group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/30 flex flex-col h-full">
-<div class="relative h-64 overflow-hidden">
-<img alt="Nainital" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A breathtaking panoramic view of Naini Lake in Nainital, surrounded by steep mountain slopes dotted with colorful colonial-style houses. Several rowboats create ripples in the deep blue water under a clear afternoon sun. The mood is refreshing and serene, showcasing the natural beauty of the Kumaon region. The photograph is vibrant and airy, emphasizing the clean hill station environment." src="https://images.unsplash.com/photo-1605649487212-47bdab064df7?auto=format&fit=crop&w=1200&q=80"/>
-<div class="absolute top-4 left-4 bg-primary/80 backdrop-blur-md text-white px-3 py-1 rounded text-label-sm font-bold">HILLS</div>
-</div>
-<div class="p-6 flex flex-col flex-grow">
-<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Nainital</h3>
-<p class="font-body-md text-body-md text-on-surface-variant mb-6 line-clamp-2">A refreshing escape to the pear-shaped lake nestled in the Kumaon hills.</p>
-<div class="flex flex-wrap gap-2 mb-8">
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">sailing</span> Naini Lake
-                                </span>
-<span class="bg-surface-container-high px-3 py-1 rounded-full text-label-sm text-primary flex items-center gap-1">
-<span class="material-symbols-outlined text-[16px]">landscape</span> Snow View
-                                </span>
-</div>
-<button class="mt-auto w-full py-3 px-6 rounded-lg border-2 border-primary text-primary font-bold hover:bg-primary hover:text-white transition-all flex items-center justify-center gap-2">
-<span class="material-symbols-outlined">directions_car</span>
-                                Inquire for Cab
-                            </button>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- CTA Section -->
-<section class="bg-primary py-24">
-<div class="max-w-container-max mx-auto px-margin-desktop text-center text-white">
-<h2 class="font-display-lg text-headline-md mb-8">Don't see your destination here?</h2>
-<p class="font-body-lg text-body-lg mb-12 opacity-80 max-w-xl mx-auto">We provide customized tour packages and outstation cab services across India. Share your plans with us!</p>
-<div class="flex flex-wrap justify-center gap-6">
-<button class="bg-secondary-container text-on-secondary-container px-10 py-4 rounded-full font-bold hover:bg-secondary-fixed transition-colors flex items-center gap-2">
-                        Customise My Trip <span class="material-symbols-outlined">arrow_forward</span>
-</button>
-<button class="border border-white/30 text-white px-10 py-4 rounded-full font-bold hover:bg-white/10 transition-colors">
-                        Download Brochure
-                    </button>
-</div>
-</div>
-</section>
+<section class="bg-[#FFFBF5] py-16 md:py-20 px-margin-desktop">
+<div class="max-w-container-max mx-auto text-center">
+<div class="flex items-center justify-center gap-3 mb-5">
+<span class="w-10 h-[1px] bg-secondary"></span>
+<span class="font-label-lg text-label-lg text-secondary tracking-widest uppercase">Sacred Journeys</span>
+<span class="w-10 h-[1px] bg-secondary"></span></div>
+<h1 class="font-display-lg text-display-lg md:text-[56px] md:leading-[64px] text-primary mb-6">India's Most Iconic <span class="italic font-normal text-secondary">Destinations</span></h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">From the ghats of Kashi to the Himalayan Char Dham — 17 hand-picked circuits, each with a verified driver, fixed transparent pricing and a vehicle matched to the terrain.</p>
+</div></section>
+<section class="py-section-gap px-margin-desktop bg-surface">
+<div class="max-w-container-max mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+<a href="d-varanasi.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Kashi_Vishwanath.jpg" alt="Varanasi, Uttar Pradesh" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Uttar Pradesh</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Varanasi</h3>
+<p class="text-sm opacity-85">Where time flows into eternity</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 905 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-ayodhya.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Shri_Ram_Janambhoomi_Mandir%2C_Ayodhya_Dham.jpg/1280px-Shri_Ram_Janambhoomi_Mandir%2C_Ayodhya_Dham.jpg" alt="Ayodhya, Uttar Pradesh" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Uttar Pradesh</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Ayodhya</h3>
+<p class="text-sm opacity-85">The birthplace of Lord Ram</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 640 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-agra.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1280px-Taj_Mahal_%28Edited%29.jpeg" alt="Agra, Uttar Pradesh" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Uttar Pradesh</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Agra</h3>
+<p class="text-sm opacity-85">A monument to eternal love</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 380 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-haridwar.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0f/Evening_view_of_Har-ki-Pauri%2C_Haridwar.jpg" alt="Haridwar, Uttarakhand" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Uttarakhand</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Haridwar</h3>
+<p class="text-sm opacity-85">The gateway to the gods</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>Our home city</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-rishikesh.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Rishikesh-Lakshman_Jhula_by_Kaustubh_Nayyar.jpg/1280px-Rishikesh-Lakshman_Jhula_by_Kaustubh_Nayyar.jpg" alt="Rishikesh, Uttarakhand" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Uttarakhand</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Rishikesh</h3>
+<p class="text-sm opacity-85">Yoga capital of the world</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 25 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-mathura.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Mathura_Temple-Mathura-India0002.JPG/1280px-Mathura_Temple-Mathura-India0002.JPG" alt="Mathura, Uttar Pradesh" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Uttar Pradesh</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Mathura</h3>
+<p class="text-sm opacity-85">The land where Krishna was born</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 360 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-vrindavan.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Banke_Bihari_Vrindavan.jpg/1280px-Banke_Bihari_Vrindavan.jpg" alt="Vrindavan, Uttar Pradesh" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Uttar Pradesh</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Vrindavan</h3>
+<p class="text-sm opacity-85">The playground of Krishna</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 370 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-amritsar.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/The_Golden_Temple_of_Amrithsar_7.jpg/1280px-The_Golden_Temple_of_Amrithsar_7.jpg" alt="Amritsar, Punjab" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Punjab</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Amritsar</h3>
+<p class="text-sm opacity-85">Home of the Golden Temple</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 480 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-ujjain.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Mahakaleshwar_Temple%2C_Ujjain.jpg/1280px-Mahakaleshwar_Temple%2C_Ujjain.jpg" alt="Ujjain, Madhya Pradesh" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Madhya Pradesh</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Ujjain</h3>
+<p class="text-sm opacity-85">Abode of Mahakaleshwar</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 920 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-kedarnath.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Kedarnath_Temple_in_Rainy_season.jpg/1280px-Kedarnath_Temple_in_Rainy_season.jpg" alt="Kedarnath, Uttarakhand" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Uttarakhand</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Kedarnath</h3>
+<p class="text-sm opacity-85">The highest Jyotirlinga</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 240 km + trek</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-badrinath.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Badrinath_Temple_%2C_Uttarakhand.jpg/1280px-Badrinath_Temple_%2C_Uttarakhand.jpg" alt="Badrinath, Uttarakhand" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Uttarakhand</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Badrinath</h3>
+<p class="text-sm opacity-85">Sacred seat of Lord Vishnu</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 315 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-jaipur.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg/1280px-East_facade_Hawa_Mahal_Jaipur_from_ground_level_%28July_2022%29_-_img_01.jpg" alt="Jaipur, Rajasthan" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Rajasthan</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Jaipur</h3>
+<p class="text-sm opacity-85">The royal pink city</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 530 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-pushkar.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Evening_lights_by_the_Pushkar_Lake%2C_Pushkar.jpg/1280px-Evening_lights_by_the_Pushkar_Lake%2C_Pushkar.jpg" alt="Pushkar, Rajasthan" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Rajasthan</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Pushkar</h3>
+<p class="text-sm opacity-85">Lake town of Lord Brahma</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 670 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-nainital.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/The_Boat_and_The_Lake.jpg/1280px-The_Boat_and_The_Lake.jpg" alt="Nainital, Uttarakhand" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Uttarakhand</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Nainital</h3>
+<p class="text-sm opacity-85">The lake district of the hills</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 270 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-shirdi.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Sai_baba_samadhi_mandir_.jpg" alt="Shirdi, Maharashtra" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Maharashtra</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Shirdi</h3>
+<p class="text-sm opacity-85">The abode of Sai Baba</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 1,500 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-dwarka.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Dwarakadheesh_Temple%2C_2014.jpg" alt="Dwarka, Gujarat" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Gujarat</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Dwarka</h3>
+<p class="text-sm opacity-85">Krishna's golden kingdom</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 1,560 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a><a href="d-somnath.html" class="group block rounded-[28px] overflow-hidden bg-surface-container-lowest border border-outline-variant ss-lift">
+<div class="relative h-72 overflow-hidden">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Somanath_mandir_%28cropped%29.jpg/1280px-Somanath_mandir_%28cropped%29.jpg" alt="Somnath, Gujarat" loading="lazy" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/15 to-transparent"></div>
+<span class="absolute top-4 left-4 bg-secondary-container text-on-secondary-container text-label-sm px-3 py-1 rounded-full">Gujarat</span>
+<div class="absolute bottom-5 left-5 right-5 text-white">
+<h3 class="font-headline-sm text-headline-sm font-bold">Somnath</h3>
+<p class="text-sm opacity-85">The first Jyotirlinga</p>
+</div></div>
+<div class="p-6 flex items-center justify-between">
+<span class="flex items-center gap-2 text-on-surface-variant text-label-sm"><span class="material-symbols-outlined text-[18px] text-secondary">distance</span>From Haridwar · 1,640 km</span>
+<span class="text-secondary font-bold flex items-center gap-1 group-hover:translate-x-1 transition-transform">Explore <span class="material-symbols-outlined">trending_flat</span></span>
+</div></a>
+</div></section>
+<section class="px-margin-desktop pb-section-gap bg-surface">
+<div class="max-w-container-max mx-auto bg-primary text-on-primary rounded-[40px] p-12 text-center relative overflow-hidden">
+<div class="absolute -top-16 -right-16 w-72 h-72 bg-secondary rounded-full opacity-10 blur-3xl"></div>
+<h2 class="font-headline-md text-headline-md mb-4 relative">Don't see your destination?</h2>
+<p class="text-on-primary-container max-w-xl mx-auto mb-8 relative">We drive anywhere in India. Tell us where you need to be and we'll design a custom itinerary with the right vehicle and a trusted chauffeur.</p>
+<a href="contact.html" class="relative inline-flex items-center gap-2 bg-secondary text-white font-label-lg text-label-lg px-8 py-4 rounded-full hover:bg-white hover:text-primary transition-colors">Plan a Custom Trip <span class="material-symbols-outlined">arrow_forward</span></a>
+</div></section>
 </main>
-<footer class="bg-primary dark:bg-on-primary-container text-on-primary dark:text-on-primary-fixed">
+<!-- Footer -->
+<footer class="bg-primary text-on-primary">
 <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto">
-<div class="space-y-6">
-<div class="flex items-center gap-3">
-<div class="w-10 h-10 bg-secondary flex items-center justify-center rounded-lg">
-<span class="material-symbols-outlined text-white" style="font-variation-settings: 'FILL' 1;">temple_hindu</span>
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-2 mb-8">
+<div class="bg-secondary-container p-1 rounded-lg">
+<span class="material-symbols-outlined text-on-secondary-container text-[20px]">feed</span>
 </div>
-<span class="font-display-lg text-headline-sm font-bold text-secondary-fixed">Shiv Shakti</span>
+<div class="font-display-lg text-headline-sm font-bold text-secondary-fixed">
+                        Shiv Shakti
+                    </div>
 </div>
-<p class="font-body-md text-body-md text-surface-variant dark:text-outline-variant">Soulful pilgrimage yatras, joyful family holidays and seamless global getaways — designed with devotion and delivered with comfort since 2008.</p>
+<p class="text-surface-variant font-body-md text-body-md mb-8">
+                    Soulful transportation services designed with devotion and delivered with absolute professional comfort since 2008.
+                </p>
 <div class="flex gap-4">
-<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
 <span class="material-symbols-outlined text-[20px]">chat</span>
 </a>
-<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
 <span class="material-symbols-outlined text-[20px]">photo_camera</span>
 </a>
-<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
-<span class="material-symbols-outlined text-[20px]">public</span>
+<a class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">group</span>
 </a>
 </div>
 </div>
-<div class="space-y-6">
-<h4 class="font-bold text-lg text-secondary-fixed">Explore</h4>
-<ul class="space-y-4 font-label-sm text-label-sm text-surface-variant dark:text-outline-variant">
+<div>
+<h4 class="font-bold text-lg mb-8">Explore</h4>
+<ul class="space-y-4 text-surface-variant font-label-sm text-label-sm">
 <li><a class="hover:text-white transition-opacity duration-200" href="index.html">Home</a></li>
 <li><a class="hover:text-white transition-opacity duration-200" href="about.html">About Us</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="services.html">Tour Packages</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="destinations.html">Gallery</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="contact.html">Contact</a></li>
+<li><a class="hover:text-white transition-opacity duration-200" href="fleet.html">Fleet Gallery</a></li>
+<li><a class="hover:text-white transition-opacity duration-200" href="destinations.html">Service Area</a></li>
+<li><a class="hover:text-white transition-opacity duration-200" href="contact.html">Contact Us</a></li>
 </ul>
 </div>
-<div class="space-y-6">
-<h4 class="font-bold text-lg text-secondary-fixed">Journeys</h4>
-<ul class="space-y-4 font-label-sm text-label-sm text-surface-variant dark:text-outline-variant">
-<li><a class="hover:text-white transition-opacity duration-200" href="#">Pilgrimage Yatras</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="#">Family Holidays</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="#">Adventure Travel</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="#">International Tours</a></li>
-<li><a class="hover:text-white transition-opacity duration-200" href="#">Cab &amp; Transport</a></li>
+<div>
+<h4 class="font-bold text-lg mb-8">Journeys</h4>
+<ul class="space-y-4 text-surface-variant font-label-sm text-label-sm">
+<li><a class="hover:text-white transition-opacity duration-200" href="#">Corporate Employee Transport</a></li>
+<li><a class="hover:text-white transition-opacity duration-200" href="#">Event Logistics</a></li>
+<li><a class="hover:text-white transition-opacity duration-200" href="#">Outstation Roundtrips</a></li>
+<li><a class="hover:text-white transition-opacity duration-200" href="#">Airport Meet &amp; Greet</a></li>
+<li><a class="hover:text-white transition-opacity duration-200" href="#">Cab &amp; Driver Hire</a></li>
 </ul>
 </div>
-<div class="space-y-6">
-<h4 class="font-bold text-lg text-secondary-fixed">Reach us</h4>
-<ul class="space-y-4 font-label-sm text-label-sm text-surface-variant dark:text-outline-variant">
-<li class="flex gap-3">
+<div>
+<h4 class="font-bold text-lg mb-8">Reach us</h4>
+<ul class="space-y-6 text-surface-variant font-label-sm text-label-sm">
+<li class="flex gap-4">
 <span class="material-symbols-outlined text-secondary-fixed">location_on</span>
-<span>12, Trimurti Plaza, Lake View Road, Haridwar, Uttarakhand 249401</span>
+<span>12, Trimurti Plaza, Lake View Road,<br/>Haridwar, Uttarakhand 249401</span>
 </li>
-<li class="flex gap-3">
+<li class="flex gap-4">
 <span class="material-symbols-outlined text-secondary-fixed">call</span>
 <span>+91 90000 12345</span>
 </li>
-<li class="flex gap-3">
+<li class="flex gap-4">
 <span class="material-symbols-outlined text-secondary-fixed">mail</span>
 <span>yatra@shivshaktitoursandtravels.com</span>
 </li>
 </ul>
-<div class="pt-4">
-<div class="relative">
-<input class="w-full bg-white/5 border-white/20 rounded-full py-3 px-6 text-white placeholder:text-white/40 focus:outline-none focus:ring-2 focus:ring-secondary-fixed" placeholder="Email for travel offers" type="email"/>
-<button class="absolute right-1 top-1 bg-secondary-fixed text-primary w-10 h-10 rounded-full flex items-center justify-center hover:bg-white transition-colors">
+<div class="mt-8 flex gap-2">
+<input class="bg-white/10 border-none rounded-lg px-4 py-2 w-full text-sm outline-none focus:ring-1 focus:ring-secondary" placeholder="Email for offers" type="email"/>
+<button class="bg-secondary text-white w-10 h-10 rounded-lg flex items-center justify-center shrink-0">
 <span class="material-symbols-outlined">arrow_forward</span>
 </button>
 </div>
 </div>
 </div>
-</div>
-<div class="border-t border-white/10 px-margin-desktop py-8 max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-label-sm opacity-60">
+<div class="border-t border-white/10 px-margin-desktop py-8 max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-surface-variant text-label-sm">
 <p>© 2026 Shiv Shakti Tours &amp; Travels. All rights reserved.</p>
-<p>Crafted with devotion in Haridwar, Bharat 🪔</p>
+<p class="flex items-center gap-2 italic">Crafted with devotion in Haridwar, Bharat <span class="material-symbols-outlined text-secondary-fixed text-[16px]">eco</span></p>
 </div>
 </footer>
-<button class="fixed bottom-8 right-8 bg-secondary-container text-on-secondary-container w-12 h-12 rounded-full shadow-lg flex items-center justify-center hover:scale-110 active:scale-90 transition-all z-40" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
-<span class="material-symbols-outlined">arrow_upward</span>
-</button>
 <script src="assets/motion.js"></script>
 </body></html>
