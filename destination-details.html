@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Explore Varanasi | Shiv Shakti Travels</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#bfe9fc",
+                    "error-container": "#ffdad6",
+                    "on-secondary-fixed": "#241a00",
+                    "on-tertiary-fixed": "#001e2b",
+                    "tertiary-fixed": "#c0e8ff",
+                    "on-secondary-fixed-variant": "#574500",
+                    "primary": "#002632",
+                    "on-primary": "#ffffff",
+                    "on-tertiary-fixed-variant": "#004d66",
+                    "on-tertiary-container": "#6da9c7",
+                    "secondary": "#735c00",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-surface": "#191c1d",
+                    "on-primary-fixed": "#001f29",
+                    "on-primary-container": "#7fa8b9",
+                    "tertiary-fixed-dim": "#92cfee",
+                    "inverse-surface": "#2e3132",
+                    "surface-container-high": "#e7e8e9",
+                    "primary-container": "#0f3d4c",
+                    "surface": "#f8f9fa",
+                    "primary-fixed-dim": "#a3cddf",
+                    "secondary-container": "#fed65b",
+                    "tertiary-container": "#003d52",
+                    "secondary-fixed": "#ffe088",
+                    "surface-container": "#edeeef",
+                    "surface-variant": "#e1e3e4",
+                    "surface-container-lowest": "#ffffff",
+                    "error": "#ba1a1a",
+                    "inverse-primary": "#a3cddf",
+                    "surface-tint": "#3b6474",
+                    "on-error-container": "#93000a",
+                    "surface-container-highest": "#e1e3e4",
+                    "outline-variant": "#c1c7cb",
+                    "inverse-on-surface": "#f0f1f2",
+                    "surface-container-low": "#f3f4f5",
+                    "surface-bright": "#f8f9fa",
+                    "on-tertiary": "#ffffff",
+                    "surface-dim": "#d9dadb",
+                    "on-surface-variant": "#41484b",
+                    "on-background": "#191c1d",
+                    "on-secondary-container": "#745c00",
+                    "outline": "#71787c",
+                    "tertiary": "#002634",
+                    "on-error": "#ffffff",
+                    "on-primary-fixed-variant": "#224c5b",
+                    "background": "#f8f9fa",
+                    "on-secondary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "80px",
+                    "base": "8px",
+                    "margin-mobile": "16px",
+                    "margin-desktop": "64px",
+                    "container-max": "1280px",
+                    "gutter": "24px"
+            },
+            "fontFamily": {
+                    "display-lg-mobile": ["Plus Jakarta Sans"],
+                    "label-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "body-lg": ["Inter"],
+                    "headline-sm": ["Plus Jakarta Sans"],
+                    "display-lg": ["Plus Jakarta Sans"],
+                    "label-sm": ["Inter"],
+                    "headline-md": ["Plus Jakarta Sans"]
+            },
+            "fontSize": {
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                    "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                    "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-mask {
+            clip-path: ellipse(100% 100% at 50% 0%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- Top Navigation Bar (Shared Component) -->
+<nav class="bg-surface sticky top-0 z-50 border-b border-outline-variant transition-all duration-300">
+<div class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-primary-container rounded-lg flex items-center justify-center text-on-primary-container">
+<span class="material-symbols-outlined">temple_hindu</span>
+</div>
+<div class="flex flex-col">
+<span class="font-display-lg text-headline-sm font-bold text-primary">Shiv Shakti</span>
+<span class="font-label-sm text-secondary tracking-[0.2em] -mt-1 uppercase">Tours &amp; Travels</span>
+</div>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="index.html">Home</a>
+<a class="font-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="about.html">About Us</a>
+<a class="font-label-lg text-primary font-bold border-b-2 border-secondary pb-1" href="services.html">Tour Packages</a>
+<a class="font-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="destinations.html">Gallery</a>
+<a class="font-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-6">
+<div class="hidden lg:flex items-center gap-3">
+<div class="w-10 h-10 bg-surface-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">call</span>
+</div>
+<div class="flex flex-col">
+<span class="text-[10px] uppercase font-bold text-on-surface-variant">Talk to a planner</span>
+<span class="font-bold text-primary">+91 90000 12345</span>
+</div>
+</div>
+<button class="bg-secondary-container text-on-secondary-container px-6 py-3 rounded-full font-bold hover:shadow-lg active:scale-[0.98] transition-all">
+                    Plan My Trip
+                </button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative w-full h-[716px] flex items-end overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A cinematic, wide-angle landscape photograph of the ancient city of Varanasi at sunrise. The golden morning light reflects off the sacred Ganges River, illuminating the historic stone ghats and traditional wooden boats floating on the water. Wisps of smoke from distant ceremonies mingle with a soft haze, creating an atmosphere of profound spirituality and timelessness. The color palette is rich with deep ambers, soft teals, and earthy terracotta tones." src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=80"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/80 via-primary/20 to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-desktop pb-16">
+<div class="max-w-3xl">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 bg-secondary-fixed text-on-secondary-fixed rounded-full mb-6">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">location_on</span>
+<span class="font-label-lg uppercase">Spiritual Capital of India</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-white mb-4">Varanasi: Where Time Flows into Eternity</h1>
+<p class="font-body-lg text-surface-variant opacity-90 max-w-2xl">
+                    Experience the profound spirituality of Kashi. From the soul-stirring Ganga Aarti to the labyrinthine lanes of the Old City, we curate journeys that honor 5,000 years of living history.
+                </p>
+</div>
+</div>
+</header>
+<!-- Main Content Grid -->
+<main class="max-w-container-max mx-auto px-margin-desktop py-section-gap">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Column: Content -->
+<div class="lg:col-span-8 space-y-16">
+<!-- Detailed Overview -->
+<section>
+<div class="flex items-center gap-4 mb-6">
+<span class="w-12 h-[2px] bg-secondary-container"></span>
+<h2 class="font-label-lg text-secondary uppercase tracking-widest">The Soul of Kashi</h2>
+</div>
+<div class="prose prose-lg max-w-none text-on-surface-variant font-body-lg leading-relaxed space-y-6">
+<p>
+                            Varanasi, also known as Benares or Kashi, is one of the oldest continuously inhabited cities in the world. For the devout, it is the city of Lord Shiva, where the celestial Ganges descends to earth. Our tour focuses on revealing the city's layers—the architectural marvels, the rhythmic chants of the Vedas, and the quiet dignity of the burning ghats.
+                        </p>
+<p>
+                            We provide more than just transport; we provide context. Our guides are local scholars who understand the nuances of the rituals and the history of every temple stone. Whether you seek spiritual solace or historical depth, Varanasi offers a transformative experience that stays with you long after you leave its shores.
+                        </p>
+</div>
+</section>
+<!-- Popular Attractions Bento -->
+<section>
+<h3 class="font-headline-md text-primary mb-8">Iconic Experiences</h3>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="group relative overflow-hidden rounded-2xl h-80 border border-outline-variant shadow-sm hover:shadow-xl transition-all duration-500">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A vibrant and detailed close-up shot of the evening Ganga Aarti at Dashashwamedh Ghat in Varanasi. Priests in traditional saffron robes perform synchronized fire rituals with heavy brass lamps. The warm glow of the flames contrasts beautifully against the deep blue of the twilight sky. The image captures the intense spiritual energy, the rising incense smoke, and the focused devotion of the surrounding pilgrims." src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=80"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 p-6 text-white">
+<h4 class="font-headline-sm mb-2">Ganga Aarti at Dashashwamedh</h4>
+<p class="text-sm opacity-80">A mesmerizing symphony of fire, chants, and devotion every evening.</p>
+</div>
+</div>
+<div class="group relative overflow-hidden rounded-2xl h-80 border border-outline-variant shadow-sm hover:shadow-xl transition-all duration-500">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A bright and crisp photograph of the iconic Kashi Vishwanath Temple complex in Varanasi. The golden spires of the temple glisten under a clear, brilliant blue sky. The scene is shot from a slightly elevated angle, showcasing the intricate stone carvings and the bustling but organized flow of devotees. The lighting is high-key and professional, emphasizing the architectural majesty and spiritual significance of the site." src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=80"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary via-transparent to-transparent opacity-80"></div>
+<div class="absolute bottom-0 p-6 text-white">
+<h4 class="font-headline-sm mb-2">Kashi Vishwanath Temple</h4>
+<p class="text-sm opacity-80">The spiritual heart of Varanasi, dedicated to Lord Shiva.</p>
+</div>
+</div>
+<div class="md:col-span-2 group relative overflow-hidden rounded-2xl h-64 border border-outline-variant shadow-sm hover:shadow-xl transition-all duration-500">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A serene landscape photograph of the Sarnath Dhamekh Stupa located near Varanasi. The massive ancient brick structure stands tall against a soft, overcast sky. The surrounding manicured lawns and ruins of ancient monasteries are visible in the foreground, bathed in gentle, diffused daylight. The image evokes a sense of peace, historical gravity, and the calm of Buddhist tradition." src="https://images.unsplash.com/photo-1561361513-2d000a50f0dc?auto=format&fit=crop&w=1200&q=80"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-0 p-6 text-white">
+<h4 class="font-headline-sm mb-2">Sarnath Archaeological Site</h4>
+<p class="text-sm opacity-80">The sacred grove where Buddha delivered his first sermon after enlightenment.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Transportation Section -->
+<section class="bg-surface-container rounded-3xl p-8 md:p-12 border border-outline-variant">
+<div class="flex flex-col md:flex-row md:items-center justify-between mb-8 gap-4">
+<div>
+<h3 class="font-headline-md text-primary">Fleet for the Holy Trail</h3>
+<p class="text-on-surface-variant font-body-md">Optimized comfort for Varanasi's unique terrain.</p>
+</div>
+<div class="flex gap-2">
+<span class="px-4 py-2 bg-primary-fixed text-on-primary-fixed rounded-full text-xs font-bold uppercase tracking-wider">Sanitised</span>
+<span class="px-4 py-2 bg-primary-fixed text-on-primary-fixed rounded-full text-xs font-bold uppercase tracking-wider">GPS Tracked</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Vehicle Card -->
+<div class="bg-surface-container-lowest rounded-2xl p-6 border border-outline-variant hover:border-secondary transition-colors group">
+<div class="aspect-video mb-4 overflow-hidden rounded-xl bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional studio-style photograph of a premium white Toyota Innova Crysta. The car is shown from a three-quarter front angle, parked in a clean, minimalist setting with soft, even lighting that highlights its sleek lines and pristine finish. The image communicates reliability, spaciousness, and luxury, perfectly suited for a premium travel service." src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"/>
+</div>
+<h4 class="font-bold text-primary mb-2">Luxury SUV (Innova)</h4>
+<ul class="space-y-2 mb-6">
+<li class="flex items-center gap-2 text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">groups</span> 6-7 Seater
+                                </li>
+<li class="flex items-center gap-2 text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">ac_unit</span> Dual AC
+                                </li>
+<li class="flex items-center gap-2 text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">luggage</span> 3-4 Large Bags
+                                </li>
+</ul>
+<div class="text-xs font-bold text-secondary uppercase tracking-widest">Recommended for Families</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-6 border border-outline-variant hover:border-secondary transition-colors group">
+<div class="aspect-video mb-4 overflow-hidden rounded-xl bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean, commercial-style photograph of a silver premium sedan, like a Maruti Suzuki Dzire, parked in a modern urban environment. The lighting is bright and professional, highlighting the car's polished exterior and functional design. The setting is neat and airy, emphasizing the vehicle's suitability for efficient city travel and small group excursions." src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80"/>
+</div>
+<h4 class="font-bold text-primary mb-2">Premium Sedan</h4>
+<ul class="space-y-2 mb-6">
+<li class="flex items-center gap-2 text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">person</span> 4 Seater
+                                </li>
+<li class="flex items-center gap-2 text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">ac_unit</span> Climate Control
+                                </li>
+<li class="flex items-center gap-2 text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">luggage</span> 2 Suitcases
+                                </li>
+</ul>
+<div class="text-xs font-bold text-secondary uppercase tracking-widest">Best for Couples</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl p-6 border border-outline-variant hover:border-secondary transition-colors group">
+<div class="aspect-video mb-4 overflow-hidden rounded-xl bg-surface-container">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A professional photograph of a luxury Tempo Traveller parked in front of a modern glass building. The vehicle is white, with tinted windows and a high-roof design. The morning sun reflects off the glass facade, creating a bright and prestigious atmosphere. The image emphasizes high capacity and group comfort, targeting religious tour groups or large families." src="https://images.unsplash.com/photo-1609920658906-8223bd289001?auto=format&fit=crop&w=1200&q=80"/>
+</div>
+<h4 class="font-bold text-primary mb-2">Force Traveller</h4>
+<ul class="space-y-2 mb-6">
+<li class="flex items-center gap-2 text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">groups</span> 12-17 Seater
+                                </li>
+<li class="flex items-center gap-2 text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">chair</span> Reclining Seats
+                                </li>
+<li class="flex items-center gap-2 text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">luggage</span> Overhead Racks
+                                </li>
+</ul>
+<div class="text-xs font-bold text-secondary uppercase tracking-widest">For Large Groups</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Form & Sticky Info -->
+<aside class="lg:col-span-4 lg:sticky lg:top-24 h-fit space-y-8">
+<!-- Inquiry Form -->
+<div class="bg-primary p-8 rounded-3xl shadow-xl">
+<h3 class="font-headline-sm text-white mb-2">Inquire for Varanasi</h3>
+<p class="text-primary-fixed opacity-80 text-sm mb-6">Receive a custom itinerary within 4 working hours.</p>
+<form class="space-y-4">
+<div>
+<label class="block font-label-lg text-white/70 mb-1">Full Name</label>
+<input class="w-full bg-primary-container border-outline/30 rounded-lg text-white focus:ring-secondary-fixed focus:border-secondary-fixed py-3" placeholder="John Doe" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block font-label-lg text-white/70 mb-1">Phone Number</label>
+<input class="w-full bg-primary-container border-outline/30 rounded-lg text-white focus:ring-secondary-fixed focus:border-secondary-fixed py-3" placeholder="+91" type="tel"/>
+</div>
+<div>
+<label class="block font-label-lg text-white/70 mb-1">Total Persons</label>
+<select class="w-full bg-primary-container border-outline/30 rounded-lg text-white focus:ring-secondary-fixed focus:border-secondary-fixed py-3">
+<option>2 Persons</option>
+<option>4 Persons</option>
+<option>6+ Persons</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block font-label-lg text-white/70 mb-1">Travel Dates</label>
+<input class="w-full bg-primary-container border-outline/30 rounded-lg text-white focus:ring-secondary-fixed focus:border-secondary-fixed py-3" type="date"/>
+</div>
+<button class="w-full bg-secondary-container text-on-secondary-container font-bold py-4 rounded-xl hover:bg-secondary-fixed transition-colors mt-4" type="submit">
+                            Send My Inquiry
+                        </button>
+</form>
+<div class="mt-6 flex items-center justify-center gap-3 text-white/50 text-xs">
+<span class="material-symbols-outlined text-sm">lock</span>
+<span>Your data is protected by our privacy policy.</span>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="space-y-4">
+<div class="flex items-start gap-4 p-4 bg-surface-container-low rounded-2xl border border-outline-variant">
+<div class="bg-secondary-container p-2 rounded-lg">
+<span class="material-symbols-outlined text-on-secondary-container">verified_user</span>
+</div>
+<div>
+<h5 class="font-bold text-primary">Certified Local Guides</h5>
+<p class="text-sm text-on-surface-variant">Experts who know the hidden rituals.</p>
+</div>
+</div>
+<div class="flex items-start gap-4 p-4 bg-surface-container-low rounded-2xl border border-outline-variant">
+<div class="bg-secondary-container p-2 rounded-lg">
+<span class="material-symbols-outlined text-on-secondary-container">support_agent</span>
+</div>
+<div>
+<h5 class="font-bold text-primary">24/7 Ground Support</h5>
+<p class="text-sm text-on-surface-variant">Assistance at every step of your yatra.</p>
+</div>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer (Shared Component Style) -->
+<footer class="bg-primary text-on-primary">
+<div class="max-w-container-max mx-auto px-margin-desktop py-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter mb-12">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-3 mb-6">
+<div class="w-8 h-8 bg-secondary-fixed rounded flex items-center justify-center">
+<span class="material-symbols-outlined text-on-secondary-fixed text-sm">temple_hindu</span>
+</div>
+<span class="font-display-lg text-headline-sm font-bold text-secondary-fixed">Shiv Shakti</span>
+</div>
+<p class="text-surface-variant/70 text-sm mb-6 leading-relaxed">
+                        Soulful pilgrimage yatras, joyful family holidays and seamless global getaways — designed with devotion and delivered with comfort since 2008.
+                    </p>
+<div class="flex gap-3">
+<a class="w-10 h-10 border border-outline-variant rounded-full flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+<a class="w-10 h-10 border border-outline-variant rounded-full flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">camera_alt</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-label-lg text-white mb-6 uppercase tracking-widest">Explore</h4>
+<ul class="space-y-3">
+<li><a class="text-surface-variant/70 hover:text-white transition-opacity text-sm" href="index.html">Home</a></li>
+<li><a class="text-surface-variant/70 hover:text-white transition-opacity text-sm" href="about.html">About Us</a></li>
+<li><a class="text-surface-variant/70 hover:text-white transition-opacity text-sm" href="services.html">Tour Packages</a></li>
+<li><a class="text-surface-variant/70 hover:text-white transition-opacity text-sm" href="destinations.html">Gallery</a></li>
+<li><a class="text-surface-variant/70 hover:text-white transition-opacity text-sm" href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-lg text-white mb-6 uppercase tracking-widest">Journeys</h4>
+<ul class="space-y-3">
+<li><a class="text-surface-variant/70 hover:text-white transition-opacity text-sm" href="#">Pilgrimage Yatras</a></li>
+<li><a class="text-surface-variant/70 hover:text-white transition-opacity text-sm" href="#">Family Holidays</a></li>
+<li><a class="text-surface-variant/70 hover:text-white transition-opacity text-sm" href="#">Adventure Travel</a></li>
+<li><a class="text-surface-variant/70 hover:text-white transition-opacity text-sm" href="#">International Tours</a></li>
+<li><a class="text-surface-variant/70 hover:text-white transition-opacity text-sm" href="#">Cab &amp; Transport</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-lg text-white mb-6 uppercase tracking-widest">Reach Us</h4>
+<div class="space-y-4">
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-secondary-fixed text-sm">location_on</span>
+<p class="text-surface-variant/70 text-sm">12, Trimurti Plaza, Lake View Road, Haridwar, Uttarakhand 249401</p>
+</div>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-secondary-fixed text-sm">call</span>
+<p class="text-surface-variant/70 text-sm">+91 90000 12345</p>
+</div>
+<div class="flex gap-3">
+<span class="material-symbols-outlined text-secondary-fixed text-sm">mail</span>
+<p class="text-surface-variant/70 text-sm">yatra@shivshaktitoursandtravels.com</p>
+</div>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-xs text-surface-variant/50">© 2026 Shiv Shakti Tours &amp; Travels. All rights reserved.</p>
+<p class="text-xs text-surface-variant/50">Crafted with devotion in Haridwar, Bharat 🪔</p>
+</div>
+</div>
+</footer>
+<!-- Floating Action Button for WhatsApp -->
+<a class="fixed bottom-8 right-8 w-14 h-14 bg-[#25D366] text-white rounded-full flex items-center justify-center shadow-2xl hover:scale-110 active:scale-95 transition-all z-[60]" href="https://wa.me/919000012345">
+<svg fill="currentColor" height="28" viewbox="0 0 24 24" width="28" xmlns="http://www.w3.org/2000/svg">
+<path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"></path>
+</svg>
+</a>
+<script>
+        // Simple scroll behavior for header
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('py-2', 'shadow-md');
+                nav.classList.remove('py-4');
+            } else {
+                nav.classList.add('py-4');
+                nav.classList.remove('py-2', 'shadow-md');
+            }
+        });
+
+        // Form interaction micro-animation
+        const form = document.querySelector('form');
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const btn = form.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = "Inquiry Sent!";
+            btn.classList.add('bg-green-500', 'text-white');
+            btn.disabled = true;
+            setTimeout(() => {
+                btn.innerText = originalText;
+                btn.classList.remove('bg-green-500', 'text-white');
+                btn.disabled = false;
+                form.reset();
+            }, 3000);
+        });
+    </script>
+</body></html>

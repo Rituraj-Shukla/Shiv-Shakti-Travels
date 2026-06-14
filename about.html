@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>About Us | Shiv Shakti Travels</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "primary-fixed": "#bfe9fc",
+                  "error-container": "#ffdad6",
+                  "on-secondary-fixed": "#241a00",
+                  "on-tertiary-fixed": "#001e2b",
+                  "tertiary-fixed": "#c0e8ff",
+                  "on-secondary-fixed-variant": "#574500",
+                  "primary": "#002632",
+                  "on-primary": "#ffffff",
+                  "on-tertiary-fixed-variant": "#004d66",
+                  "on-tertiary-container": "#6da9c7",
+                  "secondary": "#735c00",
+                  "secondary-fixed-dim": "#e9c349",
+                  "on-surface": "#191c1d",
+                  "on-primary-fixed": "#001f29",
+                  "on-primary-container": "#7fa8b9",
+                  "tertiary-fixed-dim": "#92cfee",
+                  "inverse-surface": "#2e3132",
+                  "surface-container-high": "#e7e8e9",
+                  "primary-container": "#0f3d4c",
+                  "surface": "#f8f9fa",
+                  "primary-fixed-dim": "#a3cddf",
+                  "secondary-container": "#fed65b",
+                  "tertiary-container": "#003d52",
+                  "secondary-fixed": "#ffe088",
+                  "surface-container": "#edeeef",
+                  "surface-variant": "#e1e3e4",
+                  "surface-container-lowest": "#ffffff",
+                  "error": "#ba1a1a",
+                  "inverse-primary": "#a3cddf",
+                  "surface-tint": "#3b6474",
+                  "on-error-container": "#93000a",
+                  "surface-container-highest": "#e1e3e4",
+                  "outline-variant": "#c1c7cb",
+                  "inverse-on-surface": "#f0f1f2",
+                  "surface-container-low": "#f3f4f5",
+                  "surface-bright": "#f8f9fa",
+                  "on-tertiary": "#ffffff",
+                  "surface-dim": "#d9dadb",
+                  "on-surface-variant": "#41484b",
+                  "on-background": "#191c1d",
+                  "on-secondary-container": "#745c00",
+                  "outline": "#71787c",
+                  "tertiary": "#002634",
+                  "on-error": "#ffffff",
+                  "on-primary-fixed-variant": "#224c5b",
+                  "background": "#f8f9fa",
+                  "on-secondary": "#ffffff"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "spacing": {
+                  "section-gap": "80px",
+                  "base": "8px",
+                  "margin-mobile": "16px",
+                  "margin-desktop": "64px",
+                  "container-max": "1280px",
+                  "gutter": "24px"
+          },
+          "fontFamily": {
+                  "display-lg-mobile": ["Plus Jakarta Sans"],
+                  "label-lg": ["Inter"],
+                  "body-md": ["Inter"],
+                  "body-lg": ["Inter"],
+                  "headline-sm": ["Plus Jakarta Sans"],
+                  "display-lg": ["Plus Jakarta Sans"],
+                  "label-sm": ["Inter"],
+                  "headline-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+                  "display-lg-mobile": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                  "label-lg": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                  "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                  "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                  "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                  "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                  "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                  "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+    }
+    .bento-card {
+      transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+    }
+    .bento-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0px 4px 20px rgba(15, 61, 76, 0.08);
+    }
+    .active-nav-link {
+      border-bottom: 2px solid #735c00;
+      padding-bottom: 4px;
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Top Navigation Shell -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-surface/90 backdrop-blur-md border-b border-outline-variant">
+<nav class="flex justify-between items-center w-full px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="font-display-lg text-headline-sm font-bold text-primary">Shiv Shakti Travels</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="index.html">Home</a>
+<a class="font-label-lg text-label-lg text-primary font-bold border-b-2 border-secondary pb-1" href="about.html">About Us</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="services.html">Tour Packages</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="destinations.html">Gallery</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary transition-colors duration-200" href="contact.html">Contact</a>
+</div>
+<div class="flex items-center gap-4">
+<div class="hidden lg:flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-[20px]">call</span>
+<span class="font-label-lg text-label-lg font-bold">+91 90000 12345</span>
+</div>
+<button class="bg-secondary text-on-secondary px-6 py-2.5 rounded-full font-label-lg text-label-lg font-bold hover:opacity-90 active:scale-95 transition-all">
+          Plan My Trip
+        </button>
+</div>
+</nav>
+</header>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="relative px-margin-desktop py-section-gap max-w-container-max mx-auto overflow-hidden">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+<div class="space-y-6">
+<div class="flex items-center gap-3">
+<div class="w-12 h-[2px] bg-secondary"></div>
+<span class="text-secondary font-bold tracking-widest text-label-sm uppercase">Legacy of Excellence</span>
+</div>
+<h1 class="font-display-lg text-display-lg lg:text-[64px] lg:leading-[72px] text-primary">
+            Reliable Journeys <br/> <span class="italic text-secondary">Since 2008</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+            For over 15 years, we've been the silent engine behind thousands of sacred pilgrimages, corporate missions, and family memories across India.
+          </p>
+<div class="flex flex-wrap gap-4 pt-4">
+<div class="flex items-center gap-2 bg-surface-container px-4 py-2 rounded-lg border border-outline-variant">
+<span class="material-symbols-outlined text-primary" data-weight="fill">verified</span>
+<span class="font-label-lg text-label-lg text-primary">15+ Years Experience</span>
+</div>
+<div class="flex items-center gap-2 bg-surface-container px-4 py-2 rounded-lg border border-outline-variant">
+<span class="material-symbols-outlined text-primary" data-weight="fill">feed</span>
+<span class="font-label-lg text-label-lg text-primary">Pan-India Fleet</span>
+</div>
+</div>
+</div>
+<div class="relative h-[400px] lg:h-[500px] rounded-[32px] overflow-hidden group">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A professional white luxury travel coach parked in front of a modern glass office building during a clear blue sky day. The lighting is crisp and bright, emphasizing a clean corporate identity. The composition is professional and grounded, showcasing the reliability of a premium fleet network for corporate travel services." src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&w=1200&q=80"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/40 to-transparent"></div>
+<div class="absolute bottom-8 left-8 bg-white/90 backdrop-blur-md p-6 rounded-2xl shadow-xl border border-white/20">
+<div class="flex gap-4">
+<div class="text-center px-4 border-r border-outline-variant">
+<p class="text-display-lg text-secondary font-bold mb-0 leading-none">15+</p>
+<p class="text-label-sm text-on-surface-variant uppercase font-bold">Years</p>
+</div>
+<div class="text-center px-4">
+<p class="text-display-lg text-secondary font-bold mb-0 leading-none">50k+</p>
+<p class="text-label-sm text-on-surface-variant uppercase font-bold">Trips</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Mission & History Bento -->
+<section class="bg-surface-container-low py-section-gap px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter h-full">
+<!-- Mission Card -->
+<div class="md:col-span-7 bg-white p-10 rounded-[32px] border border-outline-variant flex flex-col justify-center bento-card">
+<span class="text-secondary font-bold text-label-sm uppercase tracking-widest mb-4">Our Mission</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-6">Moving India with Trust, Punctuality &amp; Affordability</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+              Our journey started with a single taxi and a vision to standardize the fragmented travel industry in North India. Today, we stand as a premier transport provider, dedicated to making every mile count. Our mission is to provide safe, reliable, and accessible transport solutions for spiritual yatras, corporate logistics, and leisure travel without compromising on professionalism.
+            </p>
+</div>
+<!-- History Timeline Card -->
+<div class="md:col-span-5 bg-primary p-10 rounded-[32px] text-on-primary flex flex-col justify-between bento-card overflow-hidden relative">
+<div class="relative z-10">
+<h3 class="font-headline-sm text-headline-sm mb-8">Evolution of Shiv Shakti</h3>
+<div class="space-y-8">
+<div class="flex gap-4">
+<div class="font-bold text-secondary-fixed text-headline-sm">2008</div>
+<div>
+<p class="font-label-lg text-label-lg mb-1">Inauguration</p>
+<p class="text-label-sm opacity-70">Started in Haridwar with 2 vehicles.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="font-bold text-secondary-fixed text-headline-sm">2015</div>
+<div>
+<p class="font-label-lg text-label-lg mb-1">Fleet Expansion</p>
+<p class="text-label-sm opacity-70">Crossed 50 vehicles and pan-India permits.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="font-bold text-secondary-fixed text-headline-sm">2024</div>
+<div>
+<p class="font-label-lg text-label-lg mb-1">Corporate Leader</p>
+<p class="text-label-sm opacity-70">Leading provider for 20+ MNCs across India.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="absolute -bottom-10 -right-10 opacity-10">
+<span class="material-symbols-outlined text-[200px]" data-weight="fill">history</span>
+</div>
+</div>
+<!-- Core Values -->
+<div class="md:col-span-12 grid grid-cols-1 sm:grid-cols-3 gap-gutter">
+<div class="bg-white p-8 rounded-[24px] border border-outline-variant bento-card">
+<div class="w-12 h-12 bg-primary-fixed rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-[28px]" data-weight="fill">shield_with_heart</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Absolute Safety</h4>
+<p class="text-body-md text-on-surface-variant">Verified drivers, GPS tracking, and regular safety audits for every vehicle.</p>
+</div>
+<div class="bg-white p-8 rounded-[24px] border border-outline-variant bento-card">
+<div class="w-12 h-12 bg-secondary-fixed rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary text-[28px]" data-weight="fill">handshake</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Unwavering Trust</h4>
+<p class="text-body-md text-on-surface-variant">Transparent pricing and 24/7 dedicated support for zero-hassle journeys.</p>
+</div>
+<div class="bg-white p-8 rounded-[24px] border border-outline-variant bento-card">
+<div class="w-12 h-12 bg-primary-container rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-on-primary text-[28px]" data-weight="fill">verified</span>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Professionalism</h4>
+<p class="text-body-md text-on-surface-variant">Uniformed chauffeurs and pristine vehicle maintenance for the elite experience.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Corporate & Events Expertise -->
+<section class="py-section-gap px-margin-desktop bg-white">
+<div class="max-w-container-max mx-auto grid grid-cols-1 lg:grid-cols-2 gap-gutter items-center">
+<div class="order-2 lg:order-1 relative rounded-[32px] overflow-hidden h-[500px]">
+<img class="w-full h-full object-cover" data-alt="An interior shot of a sophisticated, modern corporate boardroom with sleek leather chairs and a polished wood table, set in a high-rise office with large windows overlooking a city skyline. The atmosphere is quiet, high-end, and professional, representing the premium corporate transportation and event logistics services offered to business clients." src="https://i.pravatar.cc/200?img=10"/>
+<div class="absolute inset-0 bg-primary/20"></div>
+<div class="absolute bottom-6 right-6 bg-secondary text-white p-6 rounded-2xl">
+<span class="text-label-sm font-bold uppercase tracking-widest block mb-2">Direct Booking</span>
+<p class="font-headline-sm mb-0">Corporate Portal</p>
+</div>
+</div>
+<div class="order-1 lg:order-2 space-y-8">
+<div class="space-y-4">
+<span class="text-secondary font-bold text-label-sm uppercase tracking-widest">Specialized Services</span>
+<h2 class="font-headline-md text-headline-md text-primary lg:text-[40px] lg:leading-tight">Corporate Logistics &amp; Event Management</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+              From managing airport transfers for massive conferences to long-term employee commute programs, Shiv Shakti provides a turnkey transportation solution for businesses.
+            </p>
+</div>
+<ul class="space-y-6">
+<li class="flex items-start gap-4">
+<div class="bg-primary p-2 rounded-full mt-1">
+<span class="material-symbols-outlined text-on-primary text-[18px]">check</span>
+</div>
+<div>
+<h5 class="font-label-lg text-label-lg text-primary">Priority Billing &amp; Account Management</h5>
+<p class="text-body-md text-on-surface-variant">Centralized invoicing and a dedicated account manager for corporate clients.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="bg-primary p-2 rounded-full mt-1">
+<span class="material-symbols-outlined text-on-primary text-[18px]">check</span>
+</div>
+<div>
+<h5 class="font-label-lg text-label-lg text-primary">Event Shuttles &amp; VVIP Transport</h5>
+<p class="text-body-md text-on-surface-variant">Expertise in handling large-scale wedding logistics and high-profile guest transport.</p>
+</div>
+</li>
+<li class="flex items-start gap-4">
+<div class="bg-primary p-2 rounded-full mt-1">
+<span class="material-symbols-outlined text-on-primary text-[18px]">check</span>
+</div>
+<div>
+<h5 class="font-label-lg text-label-lg text-primary">Customized Route Planning</h5>
+<p class="text-body-md text-on-surface-variant">Optimized schedules for employee transfers to ensure maximum efficiency.</p>
+</div>
+</li>
+</ul>
+<button class="border-2 border-primary text-primary px-8 py-3 rounded-full font-label-lg text-label-lg font-bold hover:bg-primary hover:text-white transition-all active:scale-95">
+            Download Corporate Brochure
+          </button>
+</div>
+</div>
+</section>
+<!-- Global Reach Section -->
+<section class="py-section-gap px-margin-desktop bg-surface-container-highest overflow-hidden">
+<div class="max-w-container-max mx-auto text-center mb-16">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">A Network That Spans The Nation</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Wherever your destination in India, we have a vehicle ready for you. Our fleet network ensures seamless connectivity from the Himalayas to the Southern coasts.</p>
+</div>
+<div class="relative h-[600px] rounded-[40px] overflow-hidden bg-primary-container">
+<!-- Interactive Map Placeholder / Background -->
+<div class="absolute inset-0 grayscale opacity-40 mix-blend-overlay">
+<img class="w-full h-full object-cover" data-alt="A stylized, minimalist map texture with subtle glowing pins across the Indian subcontinent. The map uses a dark teal and metallic grey color scheme, reflecting a professional and high-tech logistical network. The visual style is clean, modern, and trustworthy, conveying the breadth of a nationwide travel and transportation fleet." data-location="India" src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=1200&q=80"/>
+</div>
+<!-- Overlay Stats Cards -->
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 px-12 py-12 bg-white/10 backdrop-blur-xl rounded-[32px] border border-white/20 shadow-2xl">
+<div class="text-center px-4">
+<p class="text-secondary-fixed text-[40px] font-bold mb-1">200+</p>
+<p class="text-on-primary font-label-lg uppercase tracking-widest opacity-80">Cities</p>
+</div>
+<div class="text-center px-4">
+<p class="text-secondary-fixed text-[40px] font-bold mb-1">500+</p>
+<p class="text-on-primary font-label-lg uppercase tracking-widest opacity-80">Vehicles</p>
+</div>
+<div class="text-center px-4">
+<p class="text-secondary-fixed text-[40px] font-bold mb-1">100k</p>
+<p class="text-on-primary font-label-lg uppercase tracking-widest opacity-80">Safe Kilometers</p>
+</div>
+<div class="text-center px-4">
+<p class="text-secondary-fixed text-[40px] font-bold mb-1">24/7</p>
+<p class="text-on-primary font-label-lg uppercase tracking-widest opacity-80">Network Support</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Call to Action -->
+<section class="px-margin-desktop py-24">
+<div class="max-w-container-max mx-auto bg-primary rounded-[40px] p-12 lg:p-20 text-center relative overflow-hidden group">
+
+<div class="relative z-10 space-y-8">
+<h2 class="text-on-primary font-display-lg text-headline-md lg:text-[48px] leading-tight">Ready to start your next <br/> professional journey?</h2>
+<p class="text-on-primary/80 font-body-lg text-body-lg max-w-xl mx-auto">Connect with our trip curators today for a custom itinerary and transparent quote for your personal or business travel needs.</p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<button class="bg-secondary text-on-secondary px-10 py-4 rounded-full font-label-lg text-label-lg font-bold hover:scale-105 transition-transform">
+              Book Your Cab Now
+            </button>
+<button class="bg-transparent border border-white/40 text-white px-10 py-4 rounded-full font-label-lg text-label-lg font-bold hover:bg-white hover:text-primary transition-all">
+              Chat on WhatsApp
+            </button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shell -->
+<footer class="bg-primary dark:bg-on-primary-container text-on-primary">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-section-gap max-w-container-max mx-auto">
+<div class="space-y-6">
+<span class="font-display-lg text-headline-sm font-bold text-secondary-fixed block">Shiv Shakti Travels</span>
+<p class="font-body-md text-body-md opacity-70">
+          Soulful pilgrimage yatras, joyful family holidays and seamless global getaways — designed with devotion and delivered with comfort since 2008.
+        </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">public</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">chat</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-white/20 flex items-center justify-center hover:bg-white/10 transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]">alternate_email</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-secondary-fixed mb-6 uppercase tracking-widest">Explore</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="index.html">Home</a></li>
+<li><a class="font-body-md text-body-md text-secondary-fixed font-bold" href="about.html">About Us</a></li>
+<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="services.html">Tour Packages</a></li>
+<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="destinations.html">Gallery</a></li>
+<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="contact.html">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-secondary-fixed mb-6 uppercase tracking-widest">Journeys</h4>
+<ul class="space-y-4">
+<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="#">Pilgrimage Yatras</a></li>
+<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="#">Family Holidays</a></li>
+<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="#">Adventure Travel</a></li>
+<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="#">International Tours</a></li>
+<li><a class="font-body-md text-body-md opacity-70 hover:opacity-100 transition-opacity" href="#">Cab &amp; Transport</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-lg text-label-lg text-secondary-fixed mb-6 uppercase tracking-widest">Reach Us</h4>
+<ul class="space-y-4">
+<li class="flex gap-3 opacity-70">
+<span class="material-symbols-outlined text-[20px]">location_on</span>
+<span class="text-body-md">12, Trimurti Plaza, Lake View Road, Haridwar, Uttarakhand 249401</span>
+</li>
+<li class="flex gap-3 opacity-70">
+<span class="material-symbols-outlined text-[20px]">call</span>
+<span class="text-body-md">+91 90000 12345</span>
+</li>
+<li class="flex gap-3 opacity-70">
+<span class="material-symbols-outlined text-[20px]">mail</span>
+<span class="text-body-md">yatra@shivshaktitoursandtravels.com</span>
+</li>
+</ul>
+<div class="mt-8">
+<div class="flex bg-white/10 rounded-full p-1 border border-white/20">
+<input class="bg-transparent border-none focus:ring-0 text-white placeholder:text-white/40 flex-1 px-4 text-sm" placeholder="Email for travel offers" type="email"/>
+<button class="bg-secondary text-on-secondary p-2 rounded-full hover:scale-105 active:scale-95 transition-all">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="border-t border-white/10 px-margin-desktop py-6 max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="font-label-sm text-label-sm opacity-50">© 2026 Shiv Shakti Tours &amp; Travels. All rights reserved.</p>
+<p class="font-label-sm text-label-sm opacity-50 italic flex items-center gap-2">Crafted with devotion in Haridwar, Bharat <span class="material-symbols-outlined text-[14px]">favorite</span></p>
+</div>
+</div>
+</footer>
+<script>
+    // Reveal animations on scroll
+    const observerOptions = {
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('opacity-100', 'translate-y-0');
+          entry.target.classList.remove('opacity-0', 'translate-y-8');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.bento-card, section h2, section p').forEach(el => {
+      el.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-8');
+      observer.observe(el);
+    });
+  </script>
+</body></html>
