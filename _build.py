@@ -58,12 +58,10 @@ def img(title, fb):
     return wiki_img(title) or FB[fb]
 
 def hi_res(url, w=1600):
-    """Bump a Wikimedia thumbnail to a larger width for a crisp hero."""
+    """Crisp hero. Unsplash allows arbitrary widths; Wikimedia rejects non-standard
+    thumbnail sizes (HTTP 400), so leave Wikimedia URLs at their valid cached size."""
     if not url:
         return url
-    m = re.search(r'/(\d{2,4})px-', url)
-    if m and int(m.group(1)) < w:
-        return url.replace(m.group(0), "/%dpx-" % w)
     if "images.unsplash.com" in url:
         return re.sub(r'w=\d+', "w=1600", url)
     return url
